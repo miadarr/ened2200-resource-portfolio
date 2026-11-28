@@ -45,7 +45,7 @@ window.PORTFOLIO = {
 
   /* ---------- 5. Learning Experiences (extra links) ---------- */
   leB: { title: "", text: "" },             // Reflection on One Book (due date TBC)
-  leD: { video: "", poem: "Homework! Oh, Homework!", poet: "Jack Prelutsky" },
+  leD: { video: "assets/media/poem-performance.mp4", poster: "assets/media/poem-poster.jpg", poem: "Homework! Oh, Homework!", poet: "Jack Prelutsky" },
   leE: { video: "" },                        // Link to the trailer video (YouTube, Drive, etc.)
 
   /* ---------- 7. Picture Book ---------- */

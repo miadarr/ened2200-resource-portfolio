@@ -199,8 +199,8 @@
       <section class="section"><p class="eyebrow">III. Second reading</p><h2>Discussion Topic 2: Why “A Different Pond”?</h2><div class="prose no-drop" style="margin-top:16px"><p>${esc(d.topic2)}</p></div></section>`); },
     d: () => leShell("d", `
       <div class="grid g2" style="align-items:start">
-        <div class="card"><p class="eyebrow">The poem</p><h2 style="font-style:italic">“${esc(P.leD.poem)}”</h2><p class="lede" style="margin-top:8px">by ${esc(P.leD.poet)}</p><p class="muted" style="margin-top:16px;font-size:14.5px">A humorous poem performed and recorded for this Learning Experience. (The poem text isn’t reprinted here for copyright reasons.)</p></div>
-        <div>${has(P.leD.video) ? videoEmbed(P.leD.video, "Poem performance") : placeholder("Performance video", "A link to my recorded performance will be added here.", "▶")}</div>
+        <div class="card"><p class="eyebrow">The poem</p><h2 style="font-style:italic">“${esc(P.leD.poem)}”</h2><p class="lede" style="margin-top:8px">by ${esc(P.leD.poet)}</p><p class="muted" style="margin-top:16px;font-size:14.5px">A humorous poem I performed and recorded for this Learning Experience. Press play to watch my performance. (The poem text isn’t reprinted here for copyright reasons.)</p></div>
+        <div>${has(P.leD.video) ? videoEmbed(P.leD.video, `My performance of “${P.leD.poem}”`, P.leD.poster) : placeholder("Performance video", "A link to my recorded performance will be added here.", "▶")}</div>
       </div>`),
     e: () => leShell("e", `
       <p class="lede">An expository book trailer for <em>Actual Size</em> by Steve Jenkins. Below are my trailer slides, rebuilt for the web.</p>
@@ -237,12 +237,12 @@
     marks.forEach((m) => { t = t.replace(" " + m, "\n\n" + m); });
     return t.split("\n\n");
   }
-  function videoEmbed(url, title) {
+  function videoEmbed(url, title, poster) {
     const yt = url.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/);
     const drive = url.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
     const src = yt ? `https://www.youtube-nocookie.com/embed/${yt[1]}` : drive ? `https://drive.google.com/file/d/${drive[1]}/preview` : null;
     if (src) return `<div style="aspect-ratio:16/9;border-radius:14px;overflow:hidden;box-shadow:var(--shadow)"><iframe src="${esc(src)}" title="${esc(title)}" style="width:100%;height:100%;border:0" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`;
-    if (/\.(mp4|webm|mov)$/i.test(url)) return `<video src="${esc(url)}" controls playsinline style="width:100%;border-radius:14px;box-shadow:var(--shadow);background:#000;max-height:640px"></video>`;
+    if (/\.(mp4|webm|mov)$/i.test(url)) return `<video src="${esc(url)}"${poster ? ` poster="${esc(poster)}"` : ""} controls playsinline preload="metadata" aria-label="${esc(title)}" style="display:block;width:100%;max-width:360px;margin:0 auto;aspect-ratio:9/16;border-radius:16px;box-shadow:0 18px 40px rgba(31,42,68,.25);background:#000"></video>`;
     return `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">▶ Watch: ${esc(title)}</a>`;
   }
 
