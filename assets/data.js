@@ -1,0 +1,56 @@
+/* ==========================================================================
+   PORTFOLIO SETTINGS — edit this file to update the website.
+   Anything left as "" (empty) shows up on the site as a "to be added" card.
+   ========================================================================== */
+window.PORTFOLIO = {
+  student: "Mia Darr",
+  course: "Exploring Children’s Literature",
+  courseNumber: "ENED 2200-01",
+  term: "Fall 2026",
+  school: "Peabody College · Vanderbilt University",
+  instructor: "Molly F. Collins, EdD",
+
+  // Date you submit on Brightspace (final window: Dec 8–13, 2026)
+  submitted: "December 2026",
+
+  // Names of your Literature Discussion Group (LDG) members
+  ldgGroup: [],
+
+  // Short line in the footer. Edit or set to "" to remove.
+  aiNote: "Website design and code built with help from Claude (AI). Coursework content by Mia Darr.",
+
+  /* ---------- 3. Literature Discussion Groups ----------
+     For each novel, add your notes as a list of strings in `notes`.
+     `questions` are pulled automatically for Wishtree and Becoming Naomi León. */
+  novels: [
+    { id: "el-deafo", title: "El Deafo", author: "Cece Bell", date: "Thu, Sep 3", week: "Week 2 · Whole-class LDG", theme: "Digging into novels & features of good discussion questions", notes: [] },
+    { id: "towers-falling", title: "Towers Falling · Clementine · Olivetti", author: "Jewell Parker Rhodes · Sara Pennypacker · Allie Millington", date: "Thu, Sep 10", week: "Week 3 · Group choice", theme: "History & future of children’s literature", notes: [], chooseOne: true },
+    { id: "merci-suarez", title: "Merci Suárez Changes Gears", author: "Meg Medina", date: "Thu, Sep 17", week: "Week 4", theme: "Messages about SES in children’s books", notes: [] },
+    { id: "wishtree", title: "Wishtree", author: "Katherine Applegate", date: "Thu, Oct 1", week: "Week 6", theme: "Crafting the language of discussion to foster thinking", notes: [], questionsKey: "wishtree" },
+    { id: "crossover", title: "The Crossover", author: "Kwame Alexander", date: "Thu, Oct 8", week: "Week 7", theme: "The power of poetry", notes: [] },
+    { id: "where-the-mountain", title: "Where the Mountain Meets the Moon", author: "Grace Lin", date: "Thu, Oct 15", week: "Week 8", theme: "International picture books & global perspectives", notes: [] },
+    { id: "eyes-impossible", title: "The Eyes and the Impossible", author: "Dave Eggers", date: "Tue, Oct 20", week: "Week 9", theme: "How fantasy & science fiction reflect our values", notes: [] },
+    { id: "becoming-naomi-leon", title: "Becoming Naomi León", author: "Pam Muñoz Ryan", date: "Thu, Oct 29", week: "Week 10", theme: "Families & family structure", notes: [], questionsKey: "naomi" },
+    { id: "ghost-boys", title: "Ghost Boys", author: "Jewell Parker Rhodes", date: "Thu, Nov 12", week: "Week 12", theme: "Historical fiction · how literature might seed understanding", notes: [] },
+    { id: "refugee", title: "Refugee", author: "Alan Gratz", date: "Thu, Dec 3", week: "Week 15 · Final LDG", theme: "Newcomers & transnational lives", notes: [] }
+  ],
+
+  /* ---------- 4. Optional materials ---------- */
+  optional: [
+    { title: "Quiz #1", date: "Thu, Oct 8", text: "", link: "" },
+    { title: "Quiz #2", date: "Thu, Nov 12", text: "", link: "" },
+    { title: "Lambert Chapter Notes", date: "Thu, Sep 24", text: "", link: "" },
+    { title: "Blog Blitz", date: "Tue, Sep 15", text: "", link: "" }
+  ],
+
+  /* ---------- 5. Learning Experiences (extra links) ---------- */
+  leB: { title: "", text: "" },             // Reflection on One Book (due date TBC)
+  leD: { video: "", poem: "Homework! Oh, Homework!", poet: "Jack Prelutsky" },
+  leE: { video: "" },                        // Link to the trailer video (YouTube, Drive, etc.)
+
+  /* ---------- 7. Picture Book ---------- */
+  pictureBook: { title: "", blurb: "", link: "", cover: "" },   // due in class Tue, Dec 8
+
+  /* ---------- 8. Book Study Group Presentation ---------- */
+  bookStudy: { topic: "", group: [], slides: "", handout: "", books: [] }  // presented Mon, Dec 14
+};
