@@ -833,3 +833,784 @@ window.CONTENT = {
  },
  "leF": "What stands out to me the most is that Steptoe removes the part of Cinderela that usually makes the story feel passive. There is no fairy godmother and no magic makeover, and the heroine is not rescued from a life of servitude. Nyasha earns her ending because of who she already is. I find this more meaningful than the Perrault version, where Cinderella’s reward depends on a dress and a slipper. Because steptoe makes both sisters beautiful, the king’s choice cannot be about looks, so the story clearly shows that the character is what counts. I also like that the king tests the sisters himself by taking on different forms. This makes him more thoughtful than the prince in most versions, who falls for a girl after one dance. He is looking for a partner who is kind when she thinks no one important is watching, which feels like a more realistic lesson about relationships. The illustrations are another unique feature. Steptoe based them on Great Zimbabwe and the real plants and animals of the region, and the characters are drawn with dignity and detail. For many readers, especially in 1987, it was rare to see a fairy tale with Black heroine and a royal African setting presented as beautiful and majestic. I think this is the book’s biggest contribution to social awareness. It challenges the idea that fairy tales and royalty belong only to European cultures, and shows children of color that they can see themselves as heroes in these stories. It also introduces readers to Zimbabwean culture and Shona names without treating them as exotic. Finally, the story raises the issue of how we treat people who seem unimportant, like a hungry child or old woman. Manyara is kind only when it benefits her, and that is what leads to her downfall. I think this message about showing respect and generosity to everyone, regardless of their status, is just as relevant today as when the book was written."
 };
+window.CONTENT.ldgNotes = {
+ "refugee": {
+  "date": "12/3",
+  "items": [
+   {
+    "h": "Why do you think Gratz chose to tell three stories across different time periods? Would the book have been as powerful if it only followed one character?",
+    "a": [
+     "The three stories show that refugee struggles face similar struggles throughout history"
+    ],
+    "n": 1
+   },
+   {
+    "h": "How does Mahmoud's perspective on being visible versus invisible change throughout the novel?",
+    "a": [
+     "He learns that being seen can sometimes help him more than hiding"
+    ],
+    "n": 2
+   },
+   {
+    "h": "In what ways are Josef, Isabel, and Mahmoud forced to grow up too quickly? Who do you think experiences the greatest loss of childhood?",
+    "a": [
+     "All three face adult problems, but Josef loses the most because he gives up his life"
+    ],
+    "n": 3
+   },
+   {
+    "h": "How does each character's understanding of home change throughout their journey? Is home necessarily a physical place?",
+    "a": [
+     "They learn that home is wherever they feel safe and loved"
+    ],
+    "n": 4
+   },
+   {
+    "h": "What does Isabel's struggle to hear the clave symbolize? How does it connect to her cultural identity?",
+    "a": [
+     "The clave represents Isabel’s connection to Cuba and her culture"
+    ],
+    "n": 5
+   },
+   {
+    "h": "Which character's story impacted you the most and why? Did your answer change as you progressed through the book?",
+    "a": [
+     "Josef’s story impacted me the most because of how much he sacrificed himself for his family"
+    ],
+    "n": 6
+   },
+   {
+    "h": "What do the similarities between the three stories suggest about how society has or has not changed over time?",
+    "a": [
+     "The stories show that refugees still face many of the same problems today"
+    ],
+    "n": 7
+   },
+   {
+    "h": "Which decision made by a character was the hardest for you to process? Do you think you would have made the same decision?",
+    "a": [
+     "Mahmoud giving away his sister was the hardest decision, but i would have done the same to save her"
+    ],
+    "n": 8
+   },
+   {
+    "h": "How did the connection between Josef's and Mahmoud's stories at the end change your understanding of the novel?",
+    "a": [
+     "The ending shows how helping someone can make a difference years later"
+    ],
+    "n": 9
+   },
+   {
+    "h": "How does Refugee challenge the idea of a single story about refugees?",
+    "a": [
+     "The book shows that every refugee has a different story but they all want safety"
+    ],
+    "n": 10
+   }
+  ]
+ },
+ "ghost-boys": {
+  "date": "11/12",
+  "items": [
+   {
+    "h": "What are the impressions of the narration from Jerome’s perspective? Additionally, how do you think his thoughts affected readers' perspective of him?",
+    "a": [
+     "His perspective makes the story feel more personal.",
+     "It helps readers understand his emotions.",
+     "Readers feel more connected to him and his experiences."
+    ],
+    "n": 1
+   },
+   {
+    "h": "How are the characters within the story misunderstood and not seen, and what does this mean when Jerome states that he wants to be seen? What determines if a person is seen?",
+    "a": [
+     "People are often judged before others get to know them.",
+     "Being seen means being understood and accepted.",
+     "Everyone deserves to be treated as an individual."
+    ],
+    "n": 2
+   },
+   {
+    "h": "How does the story depict violence, and what types of violence does it highlight in Jerome’s everyday life?",
+    "a": [
+     "Violence can be physical, emotional, or mental.",
+     "The story shows how violence affects more than just one person.",
+     "Even small actions and unfair treatment can cause harm."
+    ],
+    "n": 3
+   },
+   {
+    "h": "How does Jerome and his family portray grief? Do they handle their emotions and feelings in different ways, and what does this illustrate?",
+    "a": [
+     "Everyone handles grief differently.",
+     "Some people express their feelings, while others keep them inside.",
+     "Grief can affect relationships and families in different ways."
+    ],
+    "n": 4
+   },
+   {
+    "h": "What is the main theme that is taken from this story, and how does the author integrate this into the characters?",
+    "a": [
+     "The importance of understanding others.",
+     "People should not be judged based on assumptions.",
+     "Everyone deserves respect and fairness."
+    ],
+    "n": 5
+   },
+   {
+    "h": "Officer Moore is not shown as a simple monster. Why might Rhodes want readers to understand his perspective without excusing what he did? What’s the difference between explaining something and excusing it?",
+    "a": [
+     "People and their decisions are complicated.",
+     "Understanding someone's actions does not mean agreeing with them.",
+     "People should still be held responsible for their mistakes."
+    ],
+    "n": 6
+   },
+   {
+    "h": "Sarah has to decide what to do with what she learns about her father. What does it cost her to speak up? When is staying silent a choice, and who does it protect?",
+    "a": [
+     "Speaking up can be difficult, especially when it involves someone close to you.",
+     "Staying silent can allow problems to continue.",
+     "Doing the right thing is not always the easiest choice."
+    ],
+    "n": 7
+   },
+   {
+    "h": "The toy gun is a central object in the story. Why use an object instead of just telling us how Jerome or Officer Moore feels? What does the toy gun come to represent?",
+    "a": [
+     "Objects can have different meanings depending on who sees them.",
+     "It shows how assumptions can have serious consequences.",
+     "Something innocent can be misunderstood."
+    ],
+    "n": 8
+   },
+   {
+    "h": "Design your own symbol (not a toy gun) that stands for being seen or remembered, and describe a moment where it could be misunderstood or ignored.",
+    "a": [
+     "A candle could represent remembering someone.",
+     "Lighting it shows that someone's life mattered.",
+     "People might ignore its meaning if they do not know the story behind it."
+    ],
+    "n": 9
+   },
+   {
+    "h": "Jerome says he doesn’t want to be forgotten. Why does being remembered matter so much, and what are real ways people and communities keep someone’s story alive?",
+    "a": [
+     "Everyone wants to feel like their life matters.",
+     "Remembering people keeps their stories alive.",
+     "Sharing stories can help others learn from the past."
+    ],
+    "n": 10
+   }
+  ]
+ },
+ "becoming-naomi-leon": {
+  "date": "10/2",
+  "items": [
+   {
+    "h": "Name change",
+    "a": [
+     "Her name matters because Outlaw makes kids tease her and makes her feel like a joke.",
+     "León means lion and connects her to her dad, her Mexican family, and her strength.",
+     "Changing her name is like changing how she sees herself",
+     "If I were her, I’d change how I talk about myself first, because a new name only matters if you believe it"
+    ],
+    "n": 1
+   },
+   {
+    "h": "Invisible or hiding?",
+    "a": [
+     "She’s mostly hiding",
+     "Being quiet keeps her safe from teasing and trouble",
+     "Being shy means you feel nervous but still want to be seen",
+     "Hiding means you’re trying not to be seen so you won’t get hurt."
+    ],
+    "n": 2
+   },
+   {
+    "h": "Gram",
+    "a": [
+     "Gram does what a parent should because she feeds them, keeps them safe, teaches them, and fights for them",
+     "What only she can do is give them family history and wisdom. She loves them like a parent and like a grandma at the same time"
+    ],
+    "n": 3
+   },
+   {
+    "h": "Skyla",
+    "a": [
+     "She’s not a total villain, but she makes harmful choices.",
+     "She only wants Naomi, not Owen, and she becomes dangerous when she drinks.",
+     "Forgiving but cautious would mean Naomi doesn’t hate her mom, but she also doesn’t trust her until Skyla proves she has changed, and she stays with Gram where she’s safe"
+    ],
+    "n": 4
+   },
+   {
+    "h": "Owen and Naomi",
+    "a": [
+     "They take care of each other.",
+     "Naomi protects Owen from people who are mean about his differences",
+     "Owen protects Naomi by staying cheerful, positive, and brave, which helps her feel less afraid"
+    ],
+    "n": 5
+   },
+   {
+    "h": "Oaxaca",
+    "a": [
+     "In Oaxaca, Naomi learns where she comes from. She meets people who look like her, hears Spanish, and finds her father."
+    ],
+    "n": 6
+   },
+   {
+    "h": "Night of the Radishes",
+    "a": [
+     "It’s unusual and special, just like Naomi.",
+     "It shows her culture, it’s about carving (which she already loves), and it’s where she can find her dad, who is also a carver.",
+     "A normal contest wouldn’t connect all those things."
+    ],
+    "n": 7
+   },
+   {
+    "h": "Carving soap",
+    "a": [
+     "Carving shows she is patient and quiet. She shows her feelings through her hands instead of her words.",
+     "Something I do slowly and carefully is think through a problem before answering, which shows I care about getting things right."
+    ],
+    "n": 8
+   },
+   {
+    "h": "Being different",
+    "a": [
+     "At first, being different is treated as a weakness, since kids make fun of Naomi’s name and Owen’s body.",
+     "By the end, it’s a strength",
+     "Naomi’s carving talent and her heritage make her proud, and Owen’s happy spirit makes everyone love him."
+    ],
+    "n": 9
+   },
+   {
+    "h": "Speaking up in court",
+    "a": [
+     "She finds her voice then because the stakes are highest",
+     "She could lose Gram and Owen. Before, staying quiet felt safer.",
+     "The book says speaking up is worth the risk when it protects the people you love and your own future"
+    ],
+    "n": 10
+   },
+   {
+    "h": "Already León or changing?",
+    "a": [
+     "Both. The strength was inside her the whole time, like a lion waiting.",
+     "But she truly changes too, because she had to learn to believe in herself and use that strength"
+    ],
+    "n": 11
+   },
+   {
+    "h": "One year later",
+    "a": [
+     "Naomi would live safely with Gram and Owen.",
+     "She would visit or write to her dad in Oaxaca, keep carving, and maybe win a contest",
+     "She would have more friends and wouldn’t be afraid to speak in class"
+    ],
+    "n": 12
+   },
+   {
+    "h": "Feeling small, then finding your voice",
+    "a": [
+     "When I was new at school, I didn’t talk to anyone because I was scared.",
+     "Then my friend got teased, and I spoke up for them. After that, I felt braver, just like Naomi in court."
+    ],
+    "n": 13
+   }
+  ]
+ },
+ "eyes-impossible": {
+  "date": "10/20",
+  "items": [
+   {
+    "h": "Dog’s perspective",
+    "a": [
+     "Seeing things through Johannes’s eyes makes human habits look strange",
+     "It reminds us that people aren’t the only ones who live in and care about a place, and it helps us notice things we usually ignore."
+    ],
+    "n": 1
+   },
+   {
+    "h": "Freedom",
+    "a": [
+     "Freedom matters to Johannes because he’s a free dog: he runs, explores, and belongs to no one.",
+     "At first freedom means doing whatever he wants.",
+     "Over time he learns it also means helping others be free and taking on responsibility, not just running wild."
+    ],
+    "n": 2
+   },
+   {
+    "h": "Community",
+    "a": [
+     "A community works when everyone has a role, trusts each other, and respects each other’s differences.",
+     "The animals have very different needs and abilities, but they succeed by sharing information"
+    ],
+    "n": 3
+   },
+   {
+    "h": "Growth",
+    "a": [
+     "Johannes starts out proud and a bit self-centered.",
+     "Through his experiences he learns loyalty, patience, and what it means to care about something bigger than himself.",
+     "He sees that his actions affect other"
+    ],
+    "n": 4
+   },
+   {
+    "h": "Who decides about the park",
+    "a": [
+     "Many readers would say both should have a say.",
+     "Humans usually control the land, but the animals actually live there and depend on it. A fair choice would consider everyone who calls the park home, not just whoever has the most power."
+    ],
+    "n": 5
+   },
+   {
+    "h": "Why animals",
+    "a": [
+     "Animals let the author talk about big ideas like freedom, change, and belonging in a fresh, gentle way.",
+     "They also let readers step outside their own human viewpoint and see the world with new eyes."
+    ],
+    "n": 6
+   },
+   {
+    "h": "Illustrations",
+    "a": [
+     "The pictures are painted like works of art, which matches the way Johannes sees the world as beautiful and full of meaning.",
+     "They show feelings and moods that words can’t fully capture",
+     "they slow the reader down to really look, just as Johannes does"
+    ],
+    "n": 7
+   },
+   {
+    "h": "The title",
+    "a": [
+     "The Eyes is Johannes’s job watching and reporting on the park.",
+     "The Impossible can mean the things that seem out of reach, like true freedom or big change. the title says that paying close attention and being brave can make impossible things possible."
+    ],
+    "n": 8
+   },
+   {
+    "h": "Making a difference without power",
+    "a": [
+     "Johannes is just a stray dog, not a leader or anyone important to humans.",
+     "Yet his speed, courage, and loyalty change things.",
+     "The book shows that anyone can make a difference by caring and acting."
+    ],
+    "n": 9
+   },
+   {
+    "h": "Change and protecting what you love",
+    "a": [
+     "The book teaches that change is a part of life and can’t always be stopped",
+     "you can face it with courage. Protecting what you love means staying loyal, working with others, and sometimes taking risks for something you believe in."
+    ],
+    "n": 10
+   }
+  ]
+ },
+ "where-the-mountain": {
+  "date": "10/15",
+  "items": [
+   {
+    "h": "By the time Dragon meets the Old Man of the Moon, has he already found what he was looking for? How did Minli help?",
+    "a": [
+     "Yes. Even though Dragon still cannot fly, he has found something more important: friendship.",
+     "Minli makes him feel valued and gives him a sense of purpose. Through their friendship, Dragon realizes that happiness is not just about being able to fly."
+    ],
+    "n": 1
+   },
+   {
+    "h": "How do Ma and Ba change while Minli is gone?",
+    "a": [
+     "Ma becomes less negative and starts appreciating what she already has.",
+     "She realizes that having Minli home is more important than being rich.",
+     "Ba continues to believe in hope and stories, but both parents learn to appreciate their family more."
+    ],
+    "n": 2
+   },
+   {
+    "h": "What does Minli learn about being wealthy or fortunate?",
+    "a": [
+     "Minli realizes that true wealth is not about money",
+     "It is about having people who love you, being grateful, and appreciating what you already have.",
+     "She learns that her family is fortunate even without much money."
+    ],
+    "n": 3
+   },
+   {
+    "h": "Why does the author include so many stories within the main story?",
+    "a": [
+     "The stories help explain the characters and teach important lessons.",
+     "They also connect different parts of Minli's journey and show how everything is related",
+     "The stories make the book more interesting while helping readers understand its message."
+    ],
+    "n": 4
+   },
+   {
+    "h": "Why does Minli choose to ask Dragon's question instead of her own?",
+    "a": [
+     "Minli cares more about helping her friend than getting what she originally wanted.",
+     "She realizes that Dragon's happiness matters to her and chooses to be selfless.",
+     "This shows how much she has grown throughout her journey."
+    ],
+    "n": 5
+   },
+   {
+    "h": "Whose opinion about stories does the book support? Does Ma change her mind?",
+    "a": [
+     "The book supports Ba's belief that stories are important.",
+     "They provide hope, teach lessons, and help people understand life.",
+     "By the end, Ma becomes more hopeful and begins to appreciate the value of stories instead of seeing them as a waste of time."
+    ],
+    "n": 6
+   },
+   {
+    "h": "What does Minli learn from the people who help her? What does the book say about kindness?",
+    "a": [
+     "Minli learns that kindness and generosity are more valuable than money",
+     "The people she meets help her without expecting anything in return, and she also helps others along the way.",
+     "The book shows that helping others creates friendships and can bring happiness to everyone involved."
+    ],
+    "n": 7
+   },
+   {
+    "h": "Why does Fruitless Mountain become green? What does it symbolize?",
+    "a": [
+     "The mountain becoming green represents hope, happiness, and positive change.",
+     "Just as the land changes, Minli and her family change by learning to appreciate what they have."
+    ],
+    "n": 8
+   }
+  ]
+ },
+ "crossover": {
+  "date": "10/8",
+  "items": [
+   {
+    "h": "Why poems?",
+    "a": [
+     "Josh lives in rhythm, so a novel in verse fits him.",
+     "Alexander can make poems move the way a game does",
+     "words zig-zag across the page during a crossover, lines speed up on a fast break, and they slow to a few words when something hurts.",
+     "A poem can also leave things out.",
+     "White space and short lines show what Josh can’t say, which is often more powerful than a paragraph explaining it."
+    ],
+    "n": 1
+   },
+   {
+    "h": "Sharing a life without seeing each other",
+    "a": [
+     "The twins share a room, a team, a haircut style, and a dad’s attention, so they assume they know each other completely.",
+     "When JB starts spending time with Alexis, Josh sees only abandonment. He never asks what JB is feeling.",
+     "JB doesn’t notice how lonely Josh is.",
+     "The book suggests that closeness can make us stop looking, because we think we already know."
+    ],
+    "n": 2
+   },
+   {
+    "h": "If JB narrated",
+    "a": [
+     "JB is more easygoing and outward-facing, so the voice would probably be lighter and more confident, with more about Alexis and less about the twin bond.",
+     "Josh’s jealousy might look unreasonable or even frightening from JB’s side, especially the broken nose.",
+     "We’d also lose the sense of being left behind, which is the emotional engine of the story.",
+     "It would feel less like a story about losing people and more like one about growing up."
+    ],
+    "n": 3
+   },
+   {
+    "h": "Dad’s rules",
+    "a": [
+     "Many readers pick the rules about family and heart, the idea that the people you play with matter more than the win.",
+     "That one shapes the ending, when the brothers find their way back to each other. But rules about toughness and pushing through pain can backfire.",
+     "Dad lives by a code of not showing weakness, and that code helps keep him away from doctors.",
+     "A rule turns harmful when following it means you can’t admit you need help."
+    ],
+    "n": 4
+   },
+   {
+    "h": "Staying quiet when worried",
+    "a": [
+     "Yes, silence is a choice, even when it feels like doing nothing.",
+     "Mom does push Dad about his health, but the boys mostly look away, partly because asking would mean admitting their hero might be fragile.",
+     "Staying quiet can protect someone’s pride or avoid a fight, but it causes harm when the risk is serious and the window to act is closing.",
+     "The book shows that respect for someone’s choices and saying “I’m scared for you” can go together."
+    ],
+    "n": 5
+   },
+   {
+    "h": "Why jealousy and fear turn into anger",
+    "a": [
+     "Anger feels stronger and safer than fear or sadness. Admitting “I’m afraid I’m losing my brother” makes you vulnerable; throwing a ball does not. Anger also points outward, so it blames someone else instead of asking you to look inward. Josh’s hard pass at JB is really grief about change, expressed in the only language that feels powerful to him."
+    ],
+    "n": 6
+   },
+   {
+    "h": "Why objects carry the meaning",
+    "a": [
+     "Objects let readers feel things without being told. When Josh loses a lock of hair, it’s more than a haircut; it’s a piece of his identity and his twinship gone. The basketball connects the whole family, and Dad’s keepsakes hold his legacy. Objects also last after people are gone, so they can carry grief and memory forward. And for characters who struggle to talk about feelings, objects do the talking for them."
+    ],
+    "n": 7
+   },
+   {
+    "h": "Designing a symbol",
+    "a": [
+     "One idea: a family key ring where each person adds a small charm that represents them. “You belong” is shown when everyone’s charm hangs together. Strain could show up when someone takes their charm off, when a charm gets lost, or when someone adds a new one (like a girlfriend’s) and the others feel crowded out. Healing could be shown by everyone choosing to put their charms back, or adding one together in memory of someone they lost. Other options include a shared playlist, a handshake, or a seat at the dinner table that stays empty when someone pulls away."
+    ],
+    "n": 8
+   },
+   {
+    "h": "Why some feelings are easier to play than say",
+    "a": [
+     "On the court, emotion has a structure: rules, a goal, a score.",
+     "You can let out anger or joy without having to explain it. Saying a feeling aloud is riskier because someone can reject it, question it, or see you differently.",
+     "Josh is fluent in basketball, so it’s his first language for emotion. The challenge of the book is learning to translate that into words."
+    ],
+    "n": 9
+   },
+   {
+    "h": "Grieving and healing together",
+    "a": [
+     "Practically, it takes time together, routines that continue, and people stepping in to help.",
+     "Emotionally, it means honesty, letting each person grieve in their own way, and forgiving the hurts that came before.",
+     "A crisis often forces this because it strips away the small grudges and assumptions that let people drift.",
+     "When Dad is gone, Josh and JB realize their fight over Alexis matters far less than having each other. The final scene on the court shows healing not as forgetting Dad but as carrying his game, and his love, forward together."
+    ],
+    "n": 10
+   }
+  ]
+ },
+ "wishtree": {
+  "date": "10/1",
+  "items": [
+   {
+    "h": "Why a tree narrator?",
+    "a": [
+     "It doesn't take sides or rush, so it can notice small things people miss",
+     "who's lonely, who looks out the window, how neighbors treat each other over years.",
+     "A tree also sees generations, so it can recognize that prejudice and kindness repeat over time"
+    ],
+    "n": 1
+   },
+   {
+    "h": "Red's age and stillness",
+    "a": [
+     "Red has watched over 200 years of families come and go.",
+     "Because Red can't move, it has to watch closely. Humans rush past each other and judge quickly.",
+     "Red shows that if you slow down and pay attention you see people as they really are."
+    ],
+    "n": 2
+   },
+   {
+    "h": "If Bongo narrated",
+    "a": [
+     "The story would be funnier, faster, and more chatty. Bongo is bold and sassy, so the book might feel less calm and wise. It might also feel more like an adventure and less like a reflection."
+    ],
+    "n": 3
+   },
+   {
+    "h": "Is silence a choice?",
+    "a": [
+     "Yes. Staying quiet when something is wrong still affects the outcome, because it lets the wrong thing continue.",
+     "Silence causes harm when someone is being bullied, excluded, or treated unfairly and nobody speaks up.",
+     "Red eventually breaks the rule because some things matter more than rules."
+    ],
+    "n": 4
+   },
+   {
+    "h": "Helping secretly",
+    "a": [
+     "It came from a kind place, and it worked out. But the risk is that you might guess wrong about what someone wants, or take away their choice.",
+     "Helping someone respects them.",
+     "Fixing things for them can feel controlling, even when it's well meant."
+    ],
+    "n": 5
+   },
+   {
+    "h": "Why carve words into the tree?",
+    "a": [
+     "Carving is permanent and public. Spoken words disappear, but a carving stays and everyone sees it. It also hurts the tree, which shows that hate damages the whole community, not just one person."
+    ],
+    "n": 6
+   },
+   {
+    "h": "An alternate symbol",
+    "a": [
+     "You don't belong: a locked gate or a chair taken away from a shared table.",
+     "You belong: an open gate, or an extra chair pulled up to the table."
+    ],
+    "n": 7
+   },
+   {
+    "h": "Why it takes a crisis",
+    "a": [
+     "Communities need a shared cause, trust, and someone willing to go first",
+     "Day-to-day, people are busy and assume someone else will act. A crisis makes the problem urgent and visible, so people finally come together."
+    ],
+    "n": 8
+   },
+   {
+    "h": "Why some wishes are hard to say",
+    "a": [
+     "Saying a wish out loud makes it real, and that means you could be disappointed.",
+     "Wishes like \"I want a friend\" also show that you feel lonely, which can feel embarrassing. Keeping it quiet feels safer."
+    ],
+    "n": 9
+   },
+   {
+    "h": "One wish to grant",
+    "a": [
+     "I'd pick a wish from someone who's new and feels alone, like Samar.",
+     "Helping someone feel welcome can change their whole life, and it makes the community stronger too."
+    ],
+    "n": 10
+   },
+   {
+    "h": "A wishtree ritual for my community",
+    "a": [
+     "Once a year, people tie a ribbon with a wish to a tree in a park.",
+     "Wishes could be about friendship, kindness, or helping neighbors. The tree answers through the community"
+    ],
+    "n": 11
+   }
+  ]
+ },
+ "merci-suarez": {
+  "date": "9/17",
+  "items": [
+   {
+    "h": "Socioeconomic background",
+    "a": [
+     "Merci's scholarship status makes her hyper-aware of what she doesn't have, the newest gadgets, easy money, family connections other kids take for granted. It makes her feel like an outsider even among friends, and it fuels some of her defensiveness and pride. She often overcompensates by acting tough or dismissive to avoid feeling embarrassed."
+    ],
+    "n": 1
+   },
+   {
+    "h": "Being kept in the dark about Lolo",
+    "a": [
+     "Merci gets frustrated because not knowing feels worse than knowing, her imagination fills in gaps, and she feels babied and disrespected. The adults are trying to protect her from pain, but arguably this backfires: Merci ends up scared and confused rather than prepared. Most readers feel she should've been told more, since she was old enough to see something was wrong anyway."
+    ],
+    "n": 2
+   },
+   {
+    "h": "Meaning of the title",
+    "a": [
+     "Beyond the literal bike-riding gears, \"changing gears\" represents Merci shifting how she moves through the world, becoming more independent, facing loss, and adjusting to new emotional speeds. She has to \"shift gears\" in friendships (Edna), in family roles (helping care for Lolo), and in self-image (accepting her family's circumstances)."
+    ],
+    "n": 3
+   },
+   {
+    "h": "Edna's behavior",
+    "a": [
+     "Edna seems threatened by Merci, maybe by her talent, honesty, or the attention Merci gets from Michael Clark.",
+     "Edna uses power to include or exclude Merci depending on her mood. Merci doesn't always handle it perfectly, she gets hurt but she grows in showing more restraint and confidence as the story goes on."
+    ],
+    "n": 4
+   },
+   {
+    "h": "Family responses to change",
+    "a": [
+     "Each family member copes differently:",
+     "Merci's mom manages logistics and worries quietly, her dad and uncles try to stay steady and protective, and Merci processes things emotionally and vocally.",
+     "This shows that families don't grieve or adjust in one \"right\" way, coping styles differ, but everyone is still pulling together."
+    ],
+    "n": 5
+   },
+   {
+    "h": "Independence vs. needing support",
+    "a": [
+     "Moments like Merci wanting to bike to school alone, or wanting to be told the truth about Lolo, show her push for independence.",
+     "she still needs her family's comfort and guidance, especially when scared or overwhelmed, showing that growing up isn't linear; kids often want freedom and reassurance at the same time."
+    ],
+    "n": 6
+   },
+   {
+    "h": "Changing understanding of others",
+    "a": [
+     "Merci initially judges classmates like Edna or wealthy peers based on surface behavior",
+     "She learns more about their home lives and pressures",
+     "becomes more compassionate and less quick to assume the worst, showing real emotional growth."
+    ],
+    "n": 7
+   },
+   {
+    "h": "Hardest part if you were Merci",
+    "a": [
+     "Many readers would say the hardest part is watching a beloved grandparent change and not being able to fix it",
+     "Idea of feeling powerless while also being expected to act older",
+     "double weight of losing a piece of childhood innocence and gaining adult-level worry all at once"
+    ],
+    "n": 8
+   }
+  ]
+ },
+ "towers-falling": {
+  "date": "9/10",
+  "items": [
+   {
+    "h": "Drawings",
+    "a": [
+     "drawings keep children engaged",
+     "help kids imagination",
+     "they make her feel more real",
+     "drawings reinforce that she isn’t a bad kid"
+    ],
+    "n": null
+   },
+   {
+    "h": "Voice and Thoughts of an 8-Year-Old",
+    "a": [
+     "she makes up words, says things that are exaggerated, shows kid side"
+    ],
+    "n": null
+   },
+   {
+    "h": "The Unnamed Brother",
+    "a": [
+     "rivalry between her and her brother",
+     "by refusing to use his real name, she asserts control where she often feels like the one causing trouble",
+     "shes asserting that her perspective on the family matters too, even when adults treat her as the problem"
+    ],
+    "n": null
+   },
+   {
+    "h": "Seeing Themself in Clementine",
+    "a": [
+     "many kids who get in trouble or feel misunderstood may relate to her",
+     "being difficult for adults does not mean you are a bad person",
+     "kids learn that mistakes do not define them"
+    ],
+    "n": null
+   },
+   {
+    "h": "Clementine and Margaret Friendship",
+    "a": [
+     "Their friendship works because they are so different",
+     "margaret is rule bound, clementine is messy and impulsive",
+     "despite conflict they choose each other",
+     "shows the lesson that friendship can surpass disagreement with maturity and loyalty"
+    ],
+    "n": null
+   },
+   {
+    "h": "First Person Perspective",
+    "a": [
+     "seeing everything through her eyes makes readers more sympathetic",
+     "we understand her intentions and what is behind her thoughts",
+     "if it was told through a parent or teacher perspective she would not come off as a likable character"
+    ],
+    "n": null
+   },
+   {
+    "h": "Paying Attention vs Being a Good Student",
+    "a": [
+     "She argues that she is paying attention just to different things like patterns, colors, her own ideas rather than what’s on the blackboard.",
+     "Kids often act with good intention just poor judgement"
+    ],
+    "n": null
+   }
+  ]
+ }
+};

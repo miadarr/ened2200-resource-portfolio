@@ -24,7 +24,7 @@ window.PORTFOLIO = {
      `questions` are pulled automatically for Wishtree and Becoming Naomi León. */
   novels: [
     { id: "el-deafo", title: "El Deafo", author: "Cece Bell", date: "Thu, Sep 3", week: "Week 2 · Whole-class LDG", theme: "Digging into novels & features of good discussion questions", notes: [] },
-    { id: "towers-falling", title: "Towers Falling · Clementine · Olivetti", author: "Jewell Parker Rhodes · Sara Pennypacker · Allie Millington", date: "Thu, Sep 10", week: "Week 3 · Group choice", theme: "History & future of children’s literature", notes: [], chooseOne: true },
+    { id: "towers-falling", title: "Clementine", author: "Sara Pennypacker", date: "Thu, Sep 10", week: "Week 3 · Our group’s choice (Towers Falling, Clementine, or Olivetti)", theme: "History & future of children’s literature", notes: [] },
     { id: "merci-suarez", title: "Merci Suárez Changes Gears", author: "Meg Medina", date: "Thu, Sep 17", week: "Week 4", theme: "Messages about SES in children’s books", notes: [] },
     { id: "wishtree", title: "Wishtree", author: "Katherine Applegate", date: "Thu, Oct 1", week: "Week 6", theme: "Crafting the language of discussion to foster thinking", notes: [], questionsKey: "wishtree" },
     { id: "crossover", title: "The Crossover", author: "Kwame Alexander", date: "Thu, Oct 8", week: "Week 7", theme: "The power of poetry", notes: [] },

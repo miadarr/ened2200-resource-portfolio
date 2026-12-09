@@ -123,7 +123,7 @@
   function viewNovels() {
     return `<div class="page">
       <header class="page-head"><p class="eyebrow">Tab 3</p><h1>Literature Discussions</h1><p class="lede">Ten Literature Discussion Group sessions, one novel each, read by the whole class. Each novel has its own page with my notes and discussion questions.</p></header>
-      <div class="novel-grid">${P.novels.map((n, i) => `<a class="novel" href="#/novels/${n.id}" style="--c:${NOVEL_COLORS[i % 10]}"><span class="spine">${i + 1}</span><div><h3>${esc(n.title)}</h3><p class="by">${esc(n.author)}</p><div class="meta"><span class="chip">${esc(n.date)}</span>${n.questionsKey ? `<span class="chip done">Discussion questions</span>` : ""}${has(n.notes) ? `<span class="chip done">Notes</span>` : ""}</div></div></a>`).join("")}</div>
+      <div class="novel-grid">${P.novels.map((n, i) => `<a class="novel" href="#/novels/${n.id}" style="--c:${NOVEL_COLORS[i % 10]}"><span class="spine">${i + 1}</span><div><h3>${esc(n.title)}</h3><p class="by">${esc(n.author)}</p><div class="meta"><span class="chip">${esc(n.date)}</span>${(C.ldgNotes || {})[n.id] ? `<span class="chip done">✓ ${C.ldgNotes[n.id].items.length} notes</span>` : ""}${n.questionsKey ? `<span class="chip done">My questions</span>` : ""}</div></div></a>`).join("")}</div>
     </div>`;
   }
   function viewNovel(id) {
@@ -137,12 +137,22 @@
         <div><p class="eyebrow">${esc(n.week)}</p><h1>${esc(n.title)}</h1><p class="lede">${esc(n.author)}</p>
           <div class="meta" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:14px"><span class="chip">📅 ${esc(n.date)}</span><span class="chip">${esc(n.theme)}</span></div></div>
       </header>
-      ${qs ? `<section><h2>My LDG Discussion Questions</h2><p class="muted" style="margin:6px 0 20px">Original questions I wrote for our group’s discussion of <em>${esc(n.title)}</em> (${qs.length} questions).</p><ol class="qlist">${qs.map((q) => `<li><span>${esc(q)}</span></li>`).join("")}</ol></section>` : ""}
-      <section class="section">${qs ? "<h2>Discussion Notes</h2>" : ""}
-        ${has(n.notes) ? `<div class="prose no-drop">${paras(n.notes)}</div>` : placeholder("Notes coming soon", n.chooseOne ? "Notes from our group’s discussion (Towers Falling, Clementine, or Olivetti) will be added here." : `My notes from the ${n.date} discussion of ${n.title} will be added here.`)}
-      </section>
+      ${notesSection(n, qs)}
       ${pager(prev && { href: `#/novels/${prev.id}`, t: prev.title }, next && { href: `#/novels/${next.id}`, t: next.title })}
     </div>`;
+  }
+
+  function notesSection(n, qs) {
+    const nd = (C.ldgNotes || {})[n.id];
+    if (nd) {
+      const items = nd.items.map((it, k) => ({ num: it.n || k + 1, tag: qs && it.n ? it.h : "", q: qs && it.n && qs[it.n - 1] ? qs[it.n - 1] : it.h, a: it.a }));
+      const intro = qs ? `The ${items.length} original discussion questions I wrote for our group, each with my notes from the discussion.`
+        : nd.items.some((x) => !x.n) ? `My notes from our group’s discussion, organized by topic.` : `${items.length} discussion questions, with my notes from our group’s discussion.`;
+      return `<section><h2>Discussion Questions &amp; My Notes</h2><p class="muted" style="margin:6px 0 20px">${esc(intro)}</p>
+        <ol class="notes">${items.map((it) => `<li><span class="nnum">${it.num}</span><div>${it.tag ? `<span class="ntag">${esc(it.tag)}</span>` : ""}<h3>${esc(it.q)}</h3><p class="nlabel">My notes</p><ul>${it.a.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div></li>`).join("")}</ol></section>`;
+    }
+    return `${qs ? `<section><h2>My LDG Discussion Questions</h2><ol class="qlist">${qs.map((q) => `<li><span>${esc(q)}</span></li>`).join("")}</ol></section>` : ""}
+      <section class="section">${has(n.notes) ? `<div class="prose no-drop">${paras(n.notes)}</div>` : placeholder("Notes coming soon", `My notes from the ${n.date} discussion of ${n.title} will be added here.`)}</section>`;
   }
 
   const READINGS = [
