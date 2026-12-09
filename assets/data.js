@@ -22,6 +22,12 @@ window.PORTFOLIO = {
   /* ---------- 3. Literature Discussion Groups ----------
      For each novel, add your notes as a list of strings in `notes`.
      `questions` are pulled automatically for Wishtree and Becoming Naomi León. */
+  // PDFs of my Reading Records (shown on the Reading Record tab)
+  rrPdfs: [
+    { label: "Books 1–15", href: "assets/docs/reading-records-1-15.pdf" },
+    { label: "Books 16–30", href: "assets/docs/reading-records-16-30.pdf" }
+  ],
+
   // PDF of all my LDG notes
   ldgPdf: "assets/docs/literature-discussion-notes.pdf",
   ldgPdfPages: 14,

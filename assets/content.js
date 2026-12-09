@@ -376,379 +376,379 @@ window.CONTENT = {
    "src": "final"
   },
   {
-   "title": "Hello Lighthouse",
-   "author": "Sophie Blackall",
-   "year": "2018",
-   "illustrator": "Sophie Blackall",
-   "publisher": "Little, Brown Books for Young Readers",
+   "title": "My Shoes and I Crossing Three Borders",
+   "author": "Rene Colato Lainez",
+   "year": "2019",
+   "illustrator": "Fabricio Vanden Broeck",
+   "publisher": "Pinata Books",
    "content": {
-    "rating": 1,
-    "comment": "The book follows a lighthouse keeper and his family through changing seasons, weather, routines, emergencies, and major life events. Daily tasks such as polishing the lens and recording the log are shown alongside storms, illness, rescue, and the birth of a child. Eventually technology changes the lighthouse and the keeper's role ends. The content makes an unfamiliar historical way of life understandable through accumulated details rather than a conventional dramatic plot."
+    "rating": 2,
+    "comment": "I really liked this book because it made me think of things that I don’t normally think about. It is about a boy who travels from El Salvador all the way to the U.S, and his shoes are with him the whole time. That is the whole point, that the shoes feel like his friends and he talks to them like they understand what is going on. When he is scared or tired, they are the one thing that always stays the same. It made me think of how lucky I am since I have never had to leave home just to be with my family."
    },
    "style": {
-    "rating": 1,
-    "comment": "Blackall uses recurring phrases and rhythmic descriptions to mirror the lighthouse's cycles and the repetitive nature of the keeper's work. The language balances factual detail with a lyrical tone, especially when describing weather and the movement of the sea. Repetition creates continuity as time passes. The text is economical enough to leave room for visual observation while still providing a strong sense of routine and change."
+    "rating": 3,
+    "comment": "I liked the style, it was super easy to follow. The book is told by the boy himself, so it feels like he is talking right to you. The author also uses a few Spanish words which make it feel authentic and the way the boy talks to his shoes is creative and sweet. The sentences are short so it never gets too confusing."
    },
    "illus": {
-    "rating": 1,
-    "comment": "The illustrations are exceptionally detailed, using watercolor and a tall, narrow format that echoes the lighthouse itself. Cutaway views reveal circular interior rooms, while exterior spreads emphasize isolation and changing weather. Repeated compositions allow readers to notice seasonal and family changes over time. Decorative borders, waves, and carefully rendered objects create a historical atmosphere and make book design part of the storytelling."
+    "rating": 2,
+    "comment": "I liked the illustrations, they really helped me envision the boy’s trip. The pictures are bright and colorful and they show all of the places he passes through. My favorite part is how the shoes are in many of the pictures so it really reminds you that they are there the whole time. The drawings show how the boy feels so you understand his emotions without reading the words."
    },
    "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because it combines historical information, family narrative, visual design, and a meditation on change. The repeated routines make the keeper's life feel real, while the final transition gives the book emotional weight. Readers can learn from the details without feeling that they are reading a textbook. Its meticulous integration of design and content warrants an overall 1."
+    "rating": 2,
+    "comment": "It was a strong story, the writing is simple and sounds like the boy is talking directly to you. The illustrations helped me envision every part of his trip. It made me realize how lucky I am and helped me see what immigration means for people."
    },
    "n": 16,
-   "src": "draft"
+   "src": "final"
   },
   {
-   "title": "The Day You Begin",
-   "author": "Jacqueline Woodson",
-   "year": "2018",
-   "illustrator": "Rafael López",
-   "publisher": "Nancy Paulsen Books",
+   "title": "How the Cookie Crumbled",
+   "author": "Gilbert Ford",
+   "year": "2017",
+   "illustrator": "Gilbert Ford",
+   "publisher": "Atheneum Books for Young Readers",
    "content": {
-    "rating": 1,
-    "comment": "The book follows children who feel different when they enter spaces where no one seems quite like them. Differences include language, experiences, appearance, food, and what children did during school breaks. The narrative gradually shifts from isolation toward connection as children find the courage to share their own stories. Instead of erasing differences, the book suggests that honest self-expression can create points of connection between people."
+    "rating": 2,
+    "comment": "I liked how it tells the true story of my favorite food and how it clears up the myth of how it was invented. A lot of people think it was an accident, but the book shows that Ruth Wakefield was a smart baker who worked hard on her recipes. It was cool to learn that something so delicious that I dream about every night has a real story behind it!"
    },
    "style": {
-    "rating": 1,
-    "comment": "Woodson's lyrical second-person narration speaks directly to the reader and uses repetition to make the experience feel both personal and universal. Long, flowing sentences are balanced with short moments of emphasis. Images such as stories becoming bridges give abstract feelings a concrete shape. The language validates discomfort without making difference itself a problem to be solved."
+    "rating": 2,
+    "comment": "The writing is fun and easy to follow. It has a very playful tone that fits a book about cookies. It explains what is true and what is not true without getting overly confusing. You learn new facts without feeling bored to death."
    },
    "illus": {
-    "rating": 1,
-    "comment": "López uses saturated color, patterned surfaces, symbolic scale, and imaginative visual metaphors. Characters sometimes appear separated by large spaces or surrounded by images that represent their memories and stories. The art does not merely repeat the text; it visualizes emotional distance and connection. Bright colors and decorative elements give the book warmth even when the subject is loneliness."
+    "rating": 2,
+    "comment": "Illustrations are bright and creative, and they make the story feel fun. They help you picture the kitchen, the inn, and the baking. The pictures made me want to keep reading."
    },
    "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because it addresses belonging without asking children to minimize what makes them different. The second-person voice invites identification, while the illustrations turn emotional ideas into memorable visual metaphors. It can support classroom discussion, but it also succeeds as an artistic work rather than functioning only as a lesson. The sophistication and accessibility of the whole book support an overall 1."
+    "rating": 2,
+    "comment": "It is a fun and informative book that makes history (something I normally fall asleep reading) feel super engaging. I learned something new about my dream food and the writing and illustrations work well together."
    },
    "n": 17,
-   "src": "draft"
+   "src": "final"
   },
   {
-   "title": "Dreamers",
-   "author": "Yuyi Morales",
-   "year": "2018",
-   "illustrator": "Yuyi Morales",
-   "publisher": "Neal Porter Books",
-   "content": {
-    "rating": 1,
-    "comment": "Morales recounts arriving in the United States from Mexico with her young son and trying to navigate an unfamiliar language and culture. The mother and child make mistakes and feel uncertain, but they discover the public library and encounter books as tools for language, imagination, and belonging. The story is autobiographical in inspiration and frames migration not only through what is left behind but also through the knowledge, stories, and dreams people carry with them."
-   },
-   "style": {
-    "rating": 1,
-    "comment": "The text is poetic and compressed, mixing English with Spanish words and using repetition to emphasize identity, resilience, and possibility. Morales avoids a conventional chronological explanation and instead writes through images, memories, and emotional impressions. The language often works like free verse, leaving interpretive space between phrases. This style matches a story about entering a world whose language is initially unfamiliar."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "Morales's mixed-media illustrations combine painting, drawing, collage, photographic textures, and handmade elements. Books and library imagery bloom into fantastical visual spaces, making literacy feel expansive rather than merely practical. Cultural motifs and objects give the pages personal specificity. The art carries autobiographical and symbolic information that the spare text does not state directly."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture-book memoir because it presents immigration through a particular lived experience while allowing young readers to understand broader feelings of uncertainty, discovery, and hope. The bilingual elements and mixed-media art are integral to the meaning rather than decorative additions. The library becomes a believable turning point without erasing difficulty. Its artistic unity and emotional resonance merit an overall 1."
-   },
-   "n": 18,
-   "src": "draft"
-  },
-  {
-   "title": "The Proudest Blue: A Story of Hijab and Family",
-   "author": "Ibtihaj Muhammad with S. K. Ali",
-   "year": "2019",
-   "illustrator": "Hatem Aly",
-   "publisher": "Little, Brown Books for Young Readers",
-   "content": {
-    "rating": 1,
-    "comment": "Faizah begins a new school year on the same day her older sister Asiya wears hijab to school for the first time. Faizah sees Asiya's blue hijab as beautiful and powerful, but other children make hurtful comments about it. She watches her sister respond with composure and draws strength from family teachings about identity and confidence. The story centers both the sisters' bond and the experience of remaining proud when others misunderstand something meaningful."
-   },
-   "style": {
-    "rating": 1,
-    "comment": "The writing uses first-person narration, recurring color imagery, and similes connected to sky and ocean. Faizah's voice allows the reader to experience both admiration and confusion without turning the story into an adult explanation of hijab. Repeated family phrases provide emotional structure and show how language can become a source of resilience. The prose is lyrical but remains accessible to young readers."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "Aly's illustrations make the blue hijab a strong visual focal point, often contrasting it with the school environment. Flowing shapes and expansive blue imagery connect Asiya's clothing with ocean and sky, extending the text's metaphors. Facial expressions and composition show the sisters' relationship and the emotional pressure of classmates' comments. The art balances realism with imaginative visual symbolism."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because it centers the meaning of hijab within a family relationship rather than presenting it as an object for outsiders to define. The book acknowledges prejudice while refusing to let cruelty become the dominant image of Asiya. Text and art repeatedly return to beauty, pride, and sisterhood. Its specific perspective and strong visual metaphors support an overall rating of 1."
-   },
-   "n": 19,
-   "src": "draft"
-  },
-  {
-   "title": "Hair Love",
-   "author": "Matthew A. Cherry",
-   "year": "2019",
-   "illustrator": "Vashti Harrison",
-   "publisher": "Kokila",
-   "content": {
-    "rating": 1,
-    "comment": "Zuri loves her natural hair and the many ways it can be styled. When she needs a special hairstyle, her father tries to help, but the process is more difficult than he expects. After several attempts, they work together using a tutorial and create a style Zuri loves. The reason for the special occasion is revealed when Zuri's mother returns home, making the hair-styling episode part of a larger family story about care and connection."
-   },
-   "style": {
-    "rating": 2,
-    "comment": "Cherry uses straightforward first-person narration and affectionate language that keeps Zuri's confidence at the center. The plot builds through repeated styling attempts, giving the middle of the story a clear comic structure. The writing is warm and efficient, though the illustrations carry more of the character nuance and emotional detail. The final reveal adds meaning to earlier actions without requiring lengthy explanation."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "Harrison's digital illustrations are expressive, polished, and attentive to the texture and versatility of Black hair. Zuri's hairstyles change dramatically across pages, making hair a source of creativity rather than a problem. The father's concentration, frustration, and tenderness are communicated through gesture and expression. Family details and the final reunion add emotional information beyond the words."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding family picture book because it celebrates natural hair while also portraying a nurturing father-daughter relationship with humor and tenderness. Zuri begins with confidence rather than needing the story to teach her that her hair is beautiful. The father's willingness to learn gives the plot movement and emotional credibility. The visual representation and family warmth make the book especially strong, earning an overall 1."
-   },
-   "n": 20,
-   "src": "draft"
-  },
-  {
-   "title": "Fry Bread: A Native American Family Story",
-   "author": "Kevin Noble Maillard",
-   "year": "2019",
-   "illustrator": "Juana Martinez-Neal",
-   "publisher": "Roaring Brook Press",
-   "content": {
-    "rating": 1,
-    "comment": "The book describes fry bread through a series of interconnected ideas: food, shape, sound, art, history, place, nation, and family. Rather than presenting one fictional plot, it builds a layered portrait of Native identity and community around a shared food tradition. The back matter expands the brief poetic statements with historical and cultural context. The content acknowledges both survival and diversity among Native peoples rather than treating Native culture as singular or only historical."
-   },
-   "style": {
-    "rating": 1,
-    "comment": "Maillard uses spare free verse, repetition, metaphor, and categorical phrases to give each spread a clear focus. Simple statements gain complexity when read alongside the illustrations and extensive back matter. The recurring structure makes the text accessible aloud while allowing words such as history and nation to carry substantial meaning. The style is poetic rather than encyclopedic, but it opens pathways into informational reading."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "Martinez-Neal's soft illustrations portray Native family and community members with varied appearances, ages, and relationships. Warm textures and rounded forms emphasize touch, food preparation, and closeness. The art expands the text's claims by showing diversity within contemporary Native life. Endpapers and visual details also contribute cultural information, making the book's design part of its informational purpose."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because it combines poetry, family representation, foodways, and historical context without flattening Native experience. The main text is accessible to young children, while the back matter substantially deepens the book for older readers and adults. Illustrations emphasize living communities rather than stereotypes. The book's layered structure and cultural specificity warrant an overall rating of 1."
-   },
-   "n": 21,
-   "src": "draft"
-  },
-  {
-   "title": "Saturday",
-   "author": "Oge Mora",
-   "year": "2019",
-   "illustrator": "Oge Mora",
-   "publisher": "Little, Brown Books for Young Readers",
-   "content": {
-    "rating": 1,
-    "comment": "Ava and her mother look forward to Saturday because it is the one day they can spend together without work or school. They plan several special activities, but each one goes wrong: story time is disrupted, the salon appointment fails, the picnic is spoiled, and they miss a show. Ava's mother becomes increasingly upset until Ava reminds her that the most important part of the day is being together. The story turns repeated disappointment into a believable family moment about expectations and connection."
-   },
-   "style": {
-    "rating": 1,
-    "comment": "Mora uses repetition and a recurring calming phrase to structure the series of setbacks. The language begins with excited declarations and gradually becomes more frantic as plans fail. Ava's final response reverses the emotional direction of the story without sounding like an adult lesson placed in a child's mouth. The text's rhythm and repeated pattern make it especially effective for reading aloud."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "The collage illustrations use painted and patterned papers, energetic shapes, and expressive lettering. Visual fragments and repeated motifs create a busy city environment while keeping Ava and her mother easy to follow. As frustrations accumulate, composition and facial expressions intensify the emotional pacing. The handmade collage quality reinforces the warmth and imperfection at the center of the story."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because the message about togetherness grows naturally from a sequence of ordinary disappointments. The mother is allowed to become frustrated, which makes the relationship feel more authentic and gives Ava a meaningful role in the resolution. The collage art is distinctive and structurally important. Its emotional honesty and visual energy support an overall rating of 1."
-   },
-   "n": 22,
-   "src": "draft"
-  },
-  {
-   "title": "Eyes That Kiss in the Corners",
-   "author": "Joanna Ho",
-   "year": "2021",
-   "illustrator": "Dung Ho",
-   "publisher": "Harper",
-   "content": {
-    "rating": 1,
-    "comment": "A young Asian girl notices that her eyes look different from those of some classmates. Instead of treating that difference as a flaw, she recognizes the same eye shape in her mother, grandmother, and younger sister. She connects her features with family stories, cultural images, love, and future possibility. The book develops from comparison toward self-recognition and pride without requiring the protagonist to change anything about herself."
-   },
-   "style": {
-    "rating": 1,
-    "comment": "Ho uses lyrical first-person prose rich in simile, metaphor, repetition, and sensory imagery. The recurring description of eyes that 'kiss in the corners' becomes an affirming refrain rather than a clinical description. References to family and cultural stories expand the meaning of physical resemblance into ancestry and belonging. The poetic language is central to the book's movement from observation to self-love."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "Dung Ho's illustrations use luminous colors, flowing shapes, and symbolic imagery that blends family scenes with landscapes, stories, and cultural references. Eyes become compositional focal points, while warm colors reinforce intimacy across generations. The art moves beyond literal portraiture to visualize memory and imagination. Its softness and detail complement the poetic text without simply duplicating it."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because it answers narrow beauty standards with a specific, intergenerational celebration rather than a generic message that everyone is beautiful. The protagonist locates beauty in family resemblance, cultural memory, and her own future. The language and images are equally important to that affirmation. Its cohesive poetic and visual design earns an overall rating of 1."
-   },
-   "n": 23,
-   "src": "draft"
-  },
-  {
-   "title": "Watercress",
-   "author": "Andrea Wang",
-   "year": "2021",
-   "illustrator": "Jason Chin",
-   "publisher": "Neal Porter Books",
-   "content": {
-    "rating": 1,
-    "comment": "A Chinese American girl feels embarrassed when her parents stop beside an Ohio road to gather watercress from a ditch. She compares the experience with buying food at a grocery store and resents what she sees as her family's difference. Her mother's memories of hunger and family life in China give the watercress a history the girl had not understood. Sharing the food allows her to see the roadside gathering as part of family memory rather than simply a source of embarrassment."
-   },
-   "style": {
-    "rating": 1,
-    "comment": "Wang uses first-person narration and precise sensory details to capture the child's discomfort without judging it. The prose is restrained, allowing the mother's history to change the meaning of earlier scenes gradually. Food becomes a recurring symbol connecting present and past. The writing respects silence and implication, especially around hardship, rather than explaining every emotion directly."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "Chin's watercolor illustrations shift between the Ohio present and images connected to the mother's past. Composition, facial expression, and muted natural colors make the roadside setting feel both ordinary and emotionally charged. Historical memories are visually integrated rather than presented as detached exposition. The pictures reveal tensions between generations and places that the narrator cannot fully articulate."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because it handles shame, memory, migration, hunger, and family connection with unusual restraint. The child is not shamed for her embarrassment; instead, new knowledge changes her interpretation. Text and watercolor images create meaning through what is remembered and what remains unsaid. The emotional and historical layering supports an overall rating of 1."
-   },
-   "n": 24,
-   "src": "draft"
-  },
-  {
-   "title": "The Rock from the Sky",
-   "author": "Jon Klassen",
-   "year": "2021",
-   "illustrator": "Jon Klassen",
-   "publisher": "Candlewick Press",
-   "content": {
-    "rating": 1,
-    "comment": "A turtle insists that his chosen spot is the perfect place to stand, even as a huge rock hangs unseen above him. Across five connected sections, the characters move through near misses, friendship tensions, imagined futures, and another strange threat. The book turns a very simple setup into an extended meditation on chance, stubbornness, companionship, and uncertainty. Much of the comedy comes from readers knowing more than the characters do."
-   },
-   "style": {
-    "rating": 1,
-    "comment": "Klassen uses extremely spare dialogue, pauses, repetition, and deadpan understatement. The slow conversational rhythm creates suspense because tiny verbal changes become important. Long stretches of apparent inactivity make sudden events funnier and stranger. The writing is inseparable from timing, with page turns functioning almost like beats in a stage performance."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "The illustrations use muted landscapes, large areas of empty space, and tiny shifts in eye direction and position. The enormous rock creates visual suspense long before the characters understand the danger. Scale and negative space make the characters look vulnerable within an indifferent environment. Later surreal imagery expands the visual world while maintaining the same restrained style."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because it achieves remarkable suspense and humor with minimal language and visual movement. Readers must monitor the page carefully and infer motives, danger, and relationship changes. The five-part structure experiments with picture-book length while remaining cohesive. Its control of timing, negative space, and dramatic irony justifies an overall rating of 1."
-   },
-   "n": 25,
-   "src": "draft"
-  },
-  {
-   "title": "Knight Owl",
-   "author": "Christopher Denise",
-   "year": "2022",
-   "illustrator": "Christopher Denise",
-   "publisher": "Christy Ottaviano Books",
-   "content": {
-    "rating": 1,
-    "comment": "Owl has always dreamed of becoming a knight. When knights begin disappearing, he joins the order and is assigned to night watch, a job that suits his nocturnal strengths. A dragon eventually appears, and Owl cannot defeat it through size or force. Instead, he uses conversation, observation, and a shared meal to resolve the confrontation, showing that his own qualities can make him heroic."
-   },
-   "style": {
-    "rating": 2,
-    "comment": "Denise uses a classic quest and underdog structure with gentle wordplay around knights and nighttime. The prose is clear and economical, giving the story a traditional fairy-tale feeling while allowing room for humor. Owl's solution grows logically from his personality rather than from a sudden new power. The writing is polished, though the visual atmosphere is the book's most distinctive achievement."
-   },
-   "illus": {
-    "rating": 1,
-    "comment": "The illustrations use dramatic lighting, medieval architecture, and cinematic scale to make tiny Owl appear both vulnerable and determined. Warm torchlight contrasts with deep night scenes, while detailed castle interiors establish a convincing fantasy world. The dragon is imposing without becoming too frightening for young readers. Expressions and composition make the final shared meal both humorous and emotionally satisfying."
-   },
-   "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because its message about using one's own strengths emerges from the plot rather than being announced. Owl succeeds through attentiveness, courage, and social intelligence instead of becoming physically powerful. The richly atmospheric illustrations elevate the familiar underdog structure. The combination of warmth, humor, and visual craft earns an overall rating of 1."
-   },
-   "n": 26,
-   "src": "draft"
-  },
-  {
-   "title": "Hot Dog",
-   "author": "Doug Salati",
-   "year": "2022",
-   "illustrator": "Doug Salati",
+   "title": "Margaret and The Moon",
+   "author": "Dean Robbins",
+   "year": "2017",
+   "illustrator": "Lucy Knisley",
    "publisher": "Knopf Books for Young Readers",
    "content": {
     "rating": 1,
-    "comment": "A small dog becomes overwhelmed by the heat, noise, crowds, and hard surfaces of a summer day in the city. When the dog refuses to continue, its owner recognizes the need for a change and takes the dog by taxi, train, and ferry to the beach. Open space, water, and play gradually restore the dog's calm. They return to the city carrying some of that renewed attention to small pleasures with them."
+    "comment": "I liked this book because it tells the true story of Margaret Hamilton, the computer scientist who helped NASA land astronauts on the moon. It starts with her curiosity as a kid who loved math and puzzles and then shows how she grew up to write the software for the Apollo missions (she sounds like the complete opposite of me!). My favorite part is that her code saved the Apollo 11 landing when the computer almost got overloaded. It is inspiring, and as a feminist and supporter of women in male-dominated fields, it was awesome to see an example of females doing big things in science and tech."
    },
    "style": {
-    "rating": 1,
-    "comment": "Salati uses brief, lyrical phrases and sensory language to contrast the compressed city experience with the openness of the beach. The text becomes more spacious and relaxed as the setting changes, so rhythm mirrors the dog's emotional regulation. Sound and movement words make the early pages feel crowded. The writing is economical and works closely with page design rather than explaining the dog's feelings directly."
+    "rating": 2,
+    "comment": "The writing style is simple and clear so even tricky ideas like computer software make sense. It reads like a story instead of a list of facts, and keeps a positive and encouraging tone the whole way. Some text is short which keeps the pages moving and makes the exciting moments feel more exciting."
    },
    "illus": {
-    "rating": 1,
-    "comment": "The illustrations control mood through color, composition, and space. Crowded urban pages compress figures and visual noise around the dog, while the beach spreads open horizontally with more breathing room. Fluid brushwork and changing palettes make the emotional shift visible. The dog's body language is expressive enough that readers can understand the need for escape before the text states it."
+    "rating": 2,
+    "comment": "They are bright and fun and have a cartoon style that makes the history feel less serious and more welcoming. They show Margaret's work and the computers in a way that is easy to understand. I liked how the pictures make her look confident."
    },
    "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because its form makes readers feel the difference between overstimulation and relief. The owner responds to the dog's behavior with care rather than punishment, and the ending suggests that calm can change how familiar surroundings are perceived. Text and visual pacing are exceptionally coordinated. The book's emotional clarity and formal control earn an overall rating of 1."
+    "rating": 2,
+    "comment": "Overall it is a very inspiring book that makes science and space history feel exciting. I had never heard of Margaret before and I liked how it showed one person’s thinking and the impact it made. I loved how it highlighted a woman as well!"
    },
-   "n": 27,
-   "src": "draft"
+   "n": 18,
+   "src": "final"
   },
   {
-   "title": "Big",
-   "author": "Vashti Harrison",
-   "year": "2023",
-   "illustrator": "Vashti Harrison",
+   "title": "Jubal’s Wish",
+   "author": "Audrey Wood",
+   "year": "2000",
+   "illustrator": "Don Wood",
+   "publisher": "The Blue Sky Press / Scholastic",
+   "content": {
+    "rating": 3,
+    "comment": "It is about a happy bullfrog named Jubal who just wants to have a picnic with his friends. His friends are all too bossy or grumpy or sad or join him so Jubal hopes to make them as happy as he is. When a wizard shows up to make his wish come true, things get worse for a while before everything works out. As someone who needs to be more empathetic, this was a great book for me to read."
+   },
+   "style": {
+    "rating": 3,
+    "comment": "It is simple and cheerful and starts with “once upon a bright and sunny day.” The short sentences and easy words make it fun to read outloud. Some parts are a bit too predictable."
+   },
+   "illus": {
+    "rating": 2,
+    "comment": "The pictures are colorful and detailed and they match the mood of the story. I liked how some pages show things from Jubal’s point of view. The picture with the wizard and Jubal’s wide eyes are my favorite."
+   },
+   "overall": {
+    "rating": 3,
+    "comment": "This is a sweet and good book with a nice message about kindness behind it. It is an easy read and the pictures help tell the story. I would recommend it to younger kids and anyone who likes happy stories."
+   },
+   "n": 19,
+   "src": "final"
+  },
+  {
+   "title": "Frosty is a Stupid Name",
+   "author": "Troy Wilson",
+   "year": "2005",
+   "illustrator": "Dean Griffiths",
+   "publisher": "Orca Book Publishers",
+   "content": {
+    "rating": 2,
+    "comment": "I liked how the book starts with a funny problem. Jenny thinks Frosty is a stupid name for her snowman and she wants a great one. After trying a ton of names that are too long, too short, too hot, or too cold she picks Bartholomew Hatty Fry. When she puts a magic hat on his head, he comes to life and the two of them go on an adventure. My favorite part is that Jenny wants to give her snowman a special day on his terms instead of hers."
+   },
+   "style": {
+    "rating": 2,
+    "comment": "The writing style is funny and a little silly, it starts with a strong, sassy line that makes you want to keep reading. I liked the jokes about bad names, like naming a dog Furry or a fish Wetty. The story jumps around a lot as it goes from naming the snowman to the imagination adventure so it can feel a bit random at times."
+   },
+   "illus": {
+    "rating": 2,
+    "comment": "They are bright and playful, and they make the imaginary world feel just as real as the backyard. I liked seeing the snowman come alive and the wild places Jenny and Bartholomew visit."
+   },
+   "overall": {
+    "rating": 2,
+    "comment": "It is a funny and creative winter book about imagination and friendship. It is silly in a good way and makes you wonder “what if?” about your own snowman."
+   },
+   "n": 20,
+   "src": "final"
+  },
+  {
+   "title": "Bippity Bop Barbershop",
+   "author": "Natasha Anastasia Tarpley",
+   "year": "2002",
+   "illustrator": "E. B. Lewis",
    "publisher": "Little, Brown Books for Young Readers",
    "content": {
-    "rating": 1,
-    "comment": "A joyful young girl is repeatedly described by others with words about her size until those words begin to change how she sees herself. She becomes isolated and visually diminished by the judgments around her. Eventually she confronts the hurt those words have caused and begins reclaiming space, voice, and self-worth. The story examines how language can shape identity while refusing to treat the girl's body as the problem."
+    "rating": 2,
+    "comment": "I liked how this book is about a boy named Miles who goes to the barbershop with his dad for his first haircut. He is nervous but his dad, the barber, and the other people in the shop support him. My favorite part is how it shows that the barbershop is a place where people care about each other, not just a place to get a haircut. It made me think about how scary doing something for the first time can feel."
    },
    "style": {
-    "rating": 1,
-    "comment": "Harrison uses spare text, repetition, and shifts in the physical presentation of words to show how labels accumulate power. Because the prose is minimal, individual words carry unusual emotional weight. The story moves from external description to internal harm and then toward self-definition. The restraint prevents the subject from becoming an abstract lecture and keeps the girl's experience at the center."
+    "rating": 2,
+    "comment": "The writing is warm and easy to follow. It feels like it from a kids point of view. It is a short story with a good pace, so it never drags. It is also a nice story about a father and son tradition."
    },
    "illus": {
     "rating": 1,
-    "comment": "The illustrations use scale as a major narrative device: the girl's size on the page changes according to how she is being treated and how she feels. Pink, gray, white space, and oversized lettering create strong visual symbolism. The relationship between text and image is especially sophisticated because hurtful words become physical visual objects. The art makes emotional pressure visible in ways prose alone could not."
+    "comment": "They are watercolor and they are beautiful and eye-catching. They use a lot of red which makes the pages pop. The characters look lifelike, and the pictures match the warm mood of the story well."
    },
    "overall": {
-    "rating": 1,
-    "comment": "This is an outstanding picture book because it uses the unique tools of the form to examine body stigma and the harm caused by language. The protagonist's body is never presented as something requiring correction. Instead, the story questions the social gaze around her and gives her agency in reclaiming her identity. The integration of typography, scale, and narrative makes the book exceptionally powerful, earning an overall 1."
+    "rating": 2,
+    "comment": "It is a sweet, feel good book about family, courage, and community. It is easy to read and the watercolor pictures make it special. I would recommend it to anyone who is nervous about trying something new."
    },
-   "n": 28,
-   "src": "draft"
+   "n": 21,
+   "src": "final"
   },
   {
-   "title": "The Yellow Bus",
-   "author": "Loren Long",
-   "year": "2024",
-   "illustrator": "Loren Long",
+   "title": "This is the Farmer",
+   "author": "Nancy Tafuri",
+   "year": "1994",
+   "illustrator": "Nancy Tafuri",
+   "publisher": "Greenwillow Books",
+   "content": {
+    "rating": 3,
+    "comment": "I like how this book is a simple chain of reaction on a farm. It starts when the farmer kisses his wife, and then one thing leads to the next. She pats the dog, and the action keeps moving through the cat, the mouse, the geese, and the donkey. My favorite part is how each small action causes the next one so you want to see what happens."
+   },
+   "style": {
+    "rating": 3,
+    "comment": "It is shorter and simple and it is in big type so it is easy to read out loud. The text is only a few words per page so the pictures do a lot of the story telling. It is clearly meant for small kids so it is not deep."
+   },
+   "illus": {
+    "rating": 1,
+    "comment": "They are bright and detailed and are the best part of the book. They show the animals and the farm in a way that makes you want to look at every page. There is a lot to notice that the words do not say. It makes sense that the author also did the pictures because the words and art fit so well."
+   },
+   "overall": {
+    "rating": 2,
+    "comment": "It is a cute and cheerful book that is great for really young kids. It is quick and the pictures are fun to look at. The chain of events makes it look very playful."
+   },
+   "n": 22,
+   "src": "final"
+  },
+  {
+   "title": "This Plus That",
+   "author": "Amy Krouse Rosenthal",
+   "year": "2011",
+   "illustrator": "Jen Corace",
+   "publisher": "HarperCollins",
+   "content": {
+    "rating": null,
+    "comment": "I like how this book turns everyday life equations made of words instead of numbers. It starts simple, like “yes+no=maybe,” and then the equations get harder and more fun as it goes. Some of my favorites were “wishes+frosting=birthday,” and “birds + buds = spring.” It made me think about how little things add up to make big moments like friendship and birthdays."
+   },
+   "style": {
+    "rating": null,
+    "comment": "The style is clever, short, and playful. Each page is just one equation so it is quick to read, but you still have to think a little to figure out the answer. The tone is warm and funny, and it invites you to join in instead of just listening. It is a creative way to teach a lesson."
+   },
+   "illus": {
+    "rating": null,
+    "comment": "They are clean and colorful, with precise black lines, washes of color, and lots of white space. They help you solve the equations and add to the happy feel of the book. I liked that the pictures are simple, so your eyes go right to the idea on each page."
+   },
+   "overall": {
+    "rating": null,
+    "comment": "It is a creative, cheerful book that makes you see regular life in a new way. It is short and easy to read, but still makes you think. I would recommend it to kids who like word games, math, or coming up with their own ideas."
+   },
+   "n": 23,
+   "src": "final"
+  },
+  {
+   "title": "Outside, Inside",
+   "author": "LeUyen Pham",
+   "year": "2021",
+   "illustrator": "LeUyen Pham",
    "publisher": "Roaring Brook Press",
    "content": {
     "rating": 1,
-    "comment": "A yellow school bus finds purpose carrying children each day, but time passes and her role changes. She later carries different passengers, becomes stationary, and eventually occupies an entirely different landscape. Through each transition, the bus continues to find meaning in being useful and connected to others. The story follows the life of an object across generations and uses that long timeline to explore change, service, loss, and renewal."
+    "comment": "I liked how the book explains the beginning of the COVID pandemic in a way kids can understand it. It starts out with an ordinary day when everyone who was outside went inside, and it shows that this happened all around the world. The book also honors doctors and nurses who kept going so everyone could stay safe. My favorite part was the end where spring comes and the book reminds you that things get better. I lived through this so it made me remember how strange that time felt."
    },
    "style": {
-    "rating": 1,
-    "comment": "Long uses personification, repetition, sound words, and a restrained narrative voice. Recurring phrases about the bus being filled with joy connect very different stages of her existence. The text does not overexplain the symbolism, allowing young readers to follow the literal bus story while older readers may notice themes about aging and purpose. The simple language gains emotional force through repetition across time."
+    "rating": 2,
+    "comment": "It was simple and gentle and told in past tense which makes it feel like looking back on a hard time now that it is over. It doesn’t preach or tell you what to do and it avoids being too sad or too cheesy. The sentences are short and calm, so even a tough topic feels easy to follow."
    },
    "illus": {
     "rating": 1,
-    "comment": "The artwork is largely black, white, and gray, with the yellow bus and selected passengers or details appearing in strong color. This selective color makes the bus an immediate focal point and visually tracks where life and connection gather around her. Wide landscapes and changes in the surrounding environment communicate the passage of years. The art gives the story a cinematic sense of time and transformation."
+    "comment": "They are warm and soft and the best part of the book. They show people all over the world staying home, and you notice small details like families, pets and neighbors on each page. Plants grow and trees bloom as the book goes on, which shows time passing and hope coming back. The cover made me curious right away."
    },
    "overall": {
     "rating": 1,
-    "comment": "This is an outstanding picture book because it makes a simple object story emotionally resonant without becoming sentimental or overly explanatory. Children can follow the changing life of the bus, while the visual progression supports broader reflection on usefulness and change. The selective color strategy is both beautiful and narratively meaningful. Its visual discipline and multigenerational scope earn an overall rating of 1."
+    "comment": "It is a comforting book about community, kindness, and hope. It is a serious topic but never feels scary and the pictures make it feel warm. I would tell someone to read this who wants to remember how people came together during the pandemic."
    },
-   "n": 29,
-   "src": "draft"
+   "n": 24,
+   "src": "final"
   },
   {
-   "title": "The Dictionary Story",
-   "author": "Oliver Jeffers and Sam Winston",
-   "year": "2024",
-   "illustrator": "Oliver Jeffers and Sam Winston",
-   "publisher": "Candlewick Press",
+   "title": "Rifka Takes a Bow",
+   "author": "Betty Rosenberg Perlov",
+   "year": "2013",
+   "illustrator": "Cosei Kawa",
+   "publisher": "Kar- Ben Publishing",
    "content": {
     "rating": 1,
-    "comment": "Dictionary watches other books tell stories and wishes she could do the same. She begins bringing entries and words to life, but the characters and concepts collide in increasingly chaotic ways until the pages become difficult to control. Alphabet helps restore order. The premise turns the dictionary itself into a character and explores the difference between arranging words and using them to create narrative."
+    "comment": "This book is about Rifka, who grows up in the Yiddish theater on New York’s Second Avenue in the 1920s. Her parents are both actors and she loves spending time backstage. One day she ends up in the spotlight herself, which is such a fun twist. It made me feel what it would be like to grow up around something so exciting."
    },
    "style": {
-    "rating": 1,
-    "comment": "The authors use metafiction, wordplay, personification, alphabetical logic, and escalating absurdity. Definitions and story language coexist, allowing readers to notice different ways words function. The book repeatedly calls attention to its own form, making vocabulary and organization part of the comedy. Its language invites rereading because background definitions and verbal jokes operate on several levels."
+    "rating": 2,
+    "comment": "The writing is easy to follow and has lots of little details that make the theater feel real. The story keeps moving, so it never gets boring. A few old time words made me pause for a second, but they helped the setting feel more real. It sounds like something you could read out loud to someone."
    },
    "illus": {
     "rating": 1,
-    "comment": "The illustrations and typography are densely integrated, with handwritten marks, printed definitions, characters, and page architecture all participating in the action. Words become visual objects, and the orderly dictionary layout gradually gives way to energetic disorder. The collaboration between Jeffers and Winston makes book design itself part of the plot. Readers can scan pages for secondary jokes and details beyond the main narrative."
+    "comment": "The pictures are bright and full of life, kind of like the theater itself. The costumes and backstage scenes are my favorite part. You can tell what time period it is just from the clothes and buildings. Honestly, I kept flipping back to look at them again."
    },
    "overall": {
     "rating": 1,
-    "comment": "This is an outstanding contemporary picture book because it treats the physical and linguistic structure of a book as material for storytelling. It is playful enough for young readers but also offers sophisticated ideas about language, classification, and narrative. The crowded pages are purposeful rather than decorative, rewarding close inspection. The integration of concept, typography, and illustration earns an overall rating of 1."
+    "comment": "This is a really cute book that also teaches you about a time and place I didn’t know much about. It is a good pick for anyone who likes performing or just likes a story about a kid finding her moment. I’d totally recommend."
+   },
+   "n": 25,
+   "src": "final"
+  },
+  {
+   "title": "Counting in the Garden",
+   "author": "Kim Parker",
+   "year": "2005",
+   "illustrator": "Kim Parker",
+   "publisher": "Orchard Books",
+   "content": {
+    "rating": 2,
+    "comment": "Kids who are learning to count would get a lot out of this one. It counts up through numbers using things you would find in a garden, which is something like kids can easily picture. The topic is simple, but that is what makes it work. I think it would be fun to count along out loud."
+   },
+   "style": {
+    "rating": 3,
+    "comment": "There is not a ton of writing since it is a counting book, which makes sense. The words are short and clear, so a little kid could follow along. It gets the job done, even if it is not super exciting to read. Simple is the whole point of this book in my opinion."
+   },
+   "illus": {
+    "rating": 1,
+    "comment": "Kim Parker did the pictures too, and they are easily the best part. The colors are bold and eye-catching, so you want to look closely at every page. Everything is clear enough to actually count. I could envision little kids pointing at everything."
+   },
+   "overall": {
+    "rating": 2,
+    "comment": "It is a fun and colorful way to practice numbers. The pictures carry the book, and the simple words make it easy for beginners. If I were teaching a little kid how to count, I would pull this one off the shelf."
+   },
+   "n": 26,
+   "src": "final"
+  },
+  {
+   "title": "The Pencil",
+   "author": "Susan Avingaq and Maren Vsetula",
+   "year": "2019",
+   "illustrator": "Charlene Chua",
+   "publisher": "Inhabit Media",
+   "content": {
+    "rating": 2,
+    "comment": "Not going to lie, I liked how a book about something as simple as a pencil can feel so important. It is written by Susan Avingaq and Maren Vsetula and shares a part of Inuit culture and life in the Arctic. I learned about a way of life I do not hear about very often. It made me think about how much a small tool can mean to someone."
+   },
+   "style": {
+    "rating": 2,
+    "comment": "The writing is gentle and simple, so it is easy to read but still has feeling. It doesn’t rush, which fits the calm mood of the story. Some words from Inuit culture may be new to some readers, and that made me curious in a good way. It sounds like someone telling you a story in person."
+   },
+   "illus": {
+    "rating": 1,
+    "comment": "The art uses soft colors and warm, snowy settings that match the story very well. The characters’ faces show a lot of emotion so you can always tell how they feel. The pictures helped me understand the setting without needing extra explaining. They feel kind of cozy."
+   },
+   "overall": {
+    "rating": 2,
+    "comment": "This is a quiet, thoughtful read that teaches you something without a lesson. I would recommend it to people who like stories about creativity and different cultures. It is one of those books that sticks with you a little after you close it."
+   },
+   "n": 27,
+   "src": "final"
+  },
+  {
+   "title": "A Lama Is Not An Alpaca",
+   "author": "Karen Jameson",
+   "year": "2023",
+   "illustrator": "Lorna Scobie",
+   "publisher": "Running Press Kids",
+   "content": {
+    "rating": 2,
+    "comment": "This book clears up the mix-up between llamas and alpacas, which I honestly could never tell apart. It explains how they are different in a funny and easy way. I learned real facts and laughed a lot! It is a great topic because who doesn’t love fuzzy animals?"
+   },
+   "style": {
+    "rating": 1,
+    "comment": "The writing is funny and a little sassy, like the book is talking right to you. The sentences are short and punchy, so it is a quick read. It teaches facts without sounding like a textbook. I smiled at a lot of parts."
+   },
+   "illus": {
+    "rating": 1,
+    "comment": "Lorna Scobie’s illustrations are adorable and full of personality. The animals have goofy expressions that made me laugh. The colors are cheerful and the pictures help show the differences between the animals. Every page is something fun to look at."
+   },
+   "overall": {
+    "rating": 1,
+    "comment": "This one is a win if you like animals and humor. It is informative but never boring and it would be a great read aloud with a group. I would read it again just for the jokes!"
+   },
+   "n": 28,
+   "src": "final"
+  },
+  {
+   "title": "Wood, Wire, Wing",
+   "author": "Kirsten W. Larson",
+   "year": "2020",
+   "illustrator": "Tracy Subisak",
+   "publisher": "Calkins Creek",
+   "content": {
+    "rating": 1,
+    "comment": "This is the true story of Otto Lilienthal, a man who studied birds to figure out how people could fly. I thought it was cool that he kept trying and learning even when it was hard. It shows how big ideas can start with noticing small things in nature. I came away super impressed with how determined he was."
+   },
+   "style": {
+    "rating": 2,
+    "comment": "The writing almost feels like poetry, with a rhythm that matches the idea of flying. It explains hard ideas without being overly confusing. A couple of parts were more serious than I expected from a picture book. Overall it flows super well."
+   },
+   "illus": {
+    "rating": 1,
+    "comment": "the art has a soft and sketchy look that reminds me of an inventor’s notebook. I loved the pages with birds and gliders in the sky. The colors feel calm but still show how exciting flying is. They really helped me picture how the gliders worked."
+   },
+   "overall": {
+    "rating": 1,
+    "comment": "It is an inspiring read about curiosity and not giving up. It is great for everyone interested in science, history, or flying. Now I kind of want to go watch birds!"
+   },
+   "n": 29,
+   "src": "final"
+  },
+  {
+   "title": "POP! The Invention of Bubble Gum",
+   "author": "Meghan McCarthy",
+   "year": "2010",
+   "illustrator": "Meghan McCarthy",
+   "publisher": "Paula Wiseman Books",
+   "content": {
+    "rating": 1,
+    "comment": "Did you know bubble gum has a real inventor? This book tells how Walter Diemer came up with it, and the reason it is pink was my favorite fun fact. It is a true story, but it reads like a mystery about how candy came to be. I learned way more than I expected from a book about gum."
+   },
+   "style": {
+    "rating": 2,
+    "comment": "The writing is quick and funny so it doesn't feel like a boring history lesson. It explains the steps clearly, and the facts are easy to remember. Sometimes it jumps around a little, but it never lost me."
+   },
+   "illus": {
+    "rating": 1,
+    "comment": "The pictures are bright and funny with a cartoon style that fits the topic. The characters look quirky, which made me laugh. Pink is everywhere, of course. They aren’t super realistic, but that adds to the charm."
+   },
+   "overall": {
+    "rating": 1,
+    "comment": "This is a sweet nonfiction book that makes history feel like a story. It is perfect for kids that like candy, inventions, or random facts. Now I want to go buy some gum!"
    },
    "n": 30,
-   "src": "draft"
+   "src": "final"
   }
  ],
  "naomi": [

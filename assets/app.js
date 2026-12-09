@@ -7,8 +7,8 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const has = (v) => (Array.isArray(v) ? v.length > 0 : !!(v && String(v).trim()));
   const RATING = { 1: "Outstanding", 2: "Superior", 3: "Recommended", 4: "Recommended, minor flaws", 5: "Marginal", 6: "Unacceptable" };
-  const ratingPill = (r, label = true) => `<span class="rating r${r}"><span class="pill">${r}</span>${label ? esc(RATING[r]) : ""}</span>`;
-  const dots = (r) => `<span class="dots r${r}" aria-hidden="true">${[1, 2, 3, 4, 5, 6].map((i) => `<i class="${i <= 7 - r ? "on" : ""}"></i>`).join("")}</span>`;
+  const ratingPill = (r, label = true) => r ? `<span class="rating r${r}"><span class="pill">${r}</span>${label ? esc(RATING[r]) : ""}</span>` : `<span class="rating r0"><span class="pill">–</span>${label ? "Not rated" : ""}</span>`;
+  const dots = (r) => `<span class="dots r${r}" aria-hidden="true">${[1, 2, 3, 4, 5, 6].map((i) => `<i class="${r && i <= 7 - r ? "on" : ""}"></i>`).join("")}</span>`;
   const placeholder = (title, text, ico = "✎") => `<div class="placeholder"><span class="ico" aria-hidden="true">${ico}</span><div><strong>${esc(title)}</strong><p>${esc(text)}</p></div></div>`;
   const paras = (arr) => arr.map((p) => `<p>${esc(p)}</p>`).join("");
   function hash(str) { let h = 2166136261; for (const ch of str) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
@@ -71,7 +71,8 @@
     </g></svg>`;
 
   /* ---------- Views ---------- */
-  const avgOverall = (RR.reduce((a, b) => a + b.overall.rating, 0) / RR.length).toFixed(2);
+  const ratedOverall = RR.filter((b) => b.overall.rating);
+  const avgOverall = (ratedOverall.reduce((a, b) => a + b.overall.rating, 0) / ratedOverall.length).toFixed(2);
   const outstanding = RR.filter((b) => b.overall.rating === 1).length;
   const sinceCount = RR.filter((b) => +b.year > 2010).length;
 
@@ -251,9 +252,10 @@
     const years = {}; RR.forEach((b) => (years[b.year] = (years[b.year] || 0) + 1));
     const ys = Object.keys(years).map(Number).sort(), ymin = ys[0], ymax = ys[ys.length - 1], maxY = Math.max(...Object.values(years));
     const allYears = []; for (let y = ymin; y <= ymax; y++) allYears.push(y);
-    const usedRatings = [...new Set(RR.flatMap((b) => ["content", "style", "illus", "overall"].map((k) => b[k].rating)))].sort();
+    const usedRatings = [...new Set(RR.flatMap((b) => ["content", "style", "illus", "overall"].map((k) => b[k].rating)))].filter(Boolean).sort();
     return `<div class="page">
       <header class="page-head"><p class="eyebrow">Tab 5</p><h1>Reading Record</h1><p class="lede">Reviews of ${RR.length} picture books. Each book is rated 1–6 for content, writing style, illustrations, and overall, using a scale based on The Horn Book’s. The numbered list comes first, and every book has its own page.</p></header>
+      ${(P.rrPdfs || []).length ? `<div class="pdf-card"><span class="pdf-ico" aria-hidden="true">PDF</span><div><h3>My Reading Records (PDF)</h3><p class="muted">The original documents I submitted, in two parts.</p></div><div class="pdf-actions">${P.rrPdfs.map((d) => `<a class="btn" href="${esc(d.href)}" target="_blank" rel="noopener">${esc(d.label)} ↗</a>`).join("")}</div></div>` : ""}
       <div class="stats" style="margin-top:0">
         <div class="stat" style="--c:#6A994E"><i></i><b>${RR.length}</b><span>picture books</span></div>
         <div class="stat" style="--c:#F3A712"><i></i><b>${sinceCount}</b><span>published after 2010</span></div>
@@ -277,9 +279,9 @@
       <section class="section"><h2>Ratings at a Glance</h2>
         <div class="charts">
           <div class="card chart"><h3>Ratings by category</h3><p class="muted">How the ${RR.length} books scored in each of the four areas.</p>
-            <div class="bars">${byCat.map((c) => `<div class="bar"><span>${c.label}</span><div class="track" role="img" aria-label="${c.label}: ${c.counts.map((n, i) => n ? `${n} rated ${i + 1}` : "").filter(Boolean).join(", ")}">${c.counts.map((n, i) => n ? `<span class="r${i + 1}" style="width:${(n / RR.length) * 100}%" title="${n} rated ${i + 1}"></span>` : "").join("")}</div><b>${(c.counts.reduce((a, n, i) => a + n * (i + 1), 0) / RR.length).toFixed(2)}</b></div>`).join("")}</div>
+            <div class="bars">${byCat.map((c) => `<div class="bar"><span>${c.label}</span><div class="track" role="img" aria-label="${c.label}: ${c.counts.map((n, i) => n ? `${n} rated ${i + 1}` : "").filter(Boolean).join(", ")}">${c.counts.map((n, i) => n ? `<span class="r${i + 1}" style="width:${(n / RR.length) * 100}%" title="${n} rated ${i + 1}"></span>` : "").join("")}</div><b>${(c.counts.reduce((a, n, i) => a + n * (i + 1), 0) / c.counts.reduce((a, n) => a + n, 0)).toFixed(2)}</b></div>`).join("")}</div>
             <div class="legend">${usedRatings.map((r) => `<span class="r${r}">${r} · ${RATING[r]}</span>`).join("")}<span style="margin-left:auto">Right column = average</span></div></div>
-          <div class="card chart"><h3>Books by publication year</h3><p class="muted">All ${RR.length} books were published after 2010.</p>
+          <div class="card chart"><h3>Books by publication year</h3><p class="muted">${sinceCount} of the ${RR.length} books were published after 2010.</p>
             <div class="years">${allYears.map((y) => `<div class="yc"><div class="yb" style="height:${((years[y] || 0) / maxY) * 100}%">${years[y] ? `<em>${years[y]}</em>` : ""}</div><small>${y}</small></div>`).join("")}</div></div>
         </div>
       </section>
@@ -293,7 +295,7 @@
       rrState = { q: q.value, sort: s.value, min: m.value };
       const needle = q.value.trim().toLowerCase();
       let rows = RR.filter((b) => (!needle || [b.title, b.author, b.illustrator, b.publisher].join(" ").toLowerCase().includes(needle)) && (m.value === "all" || b.overall.rating === +m.value));
-      const cmp = { n: (a, b) => a.n - b.n, title: (a, b) => a.title.localeCompare(b.title), author: (a, b) => a.author.localeCompare(b.author), year: (a, b) => b.year - a.year || a.n - b.n, rating: (a, b) => a.overall.rating - b.overall.rating || a.n - b.n }[s.value];
+      const cmp = { n: (a, b) => a.n - b.n, title: (a, b) => a.title.localeCompare(b.title), author: (a, b) => a.author.localeCompare(b.author), year: (a, b) => b.year - a.year || a.n - b.n, rating: (a, b) => (a.overall.rating || 9) - (b.overall.rating || 9) || a.n - b.n }[s.value];
       rows = rows.slice().sort(cmp);
       body.innerHTML = rows.map((b) => `<tr data-n="${b.n}"><td class="no">${b.n}</td><td class="t"><a href="#/reading-record/${b.n}">${esc(b.title)}</a><small>${esc(b.author)}${b.illustrator && b.illustrator !== b.author ? ` · illus. ${esc(b.illustrator)}` : ""}</small></td><td class="hide-sm">${esc(b.year)}</td><td>${ratingPill(b.overall.rating)}</td></tr>`).join("") || `<tr><td colspan="4" class="muted" style="padding:22px">No books match.</td></tr>`;
       cnt.textContent = `Showing ${rows.length} of ${RR.length} books`;

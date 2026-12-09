@@ -254,7 +254,7 @@ table.list .t a { font-family: var(--display); font-weight: 600; font-size: 16px
 table.list .t small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
 .rating { display: inline-flex; align-items: center; gap: 8px; font: 600 13px/1 var(--ui); white-space: nowrap; }
 .rating .pill { min-width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; color: #fff; font: 700 14px/1 var(--ui); background: var(--rc); }
-.r1 { --rc: #1E7F6E; } .r2 { --rc: #3D7FB8; } .r3 { --rc: #7A6CC2; } .r4 { --rc: #C98A1A; } .r5 { --rc: #C8582E; } .r6 { --rc: #A33B3B; }
+.r0 { --rc: #9AA3B2; } .r1 { --rc: #1E7F6E; } .r2 { --rc: #3D7FB8; } .r3 { --rc: #7A6CC2; } .r4 { --rc: #C98A1A; } .r5 { --rc: #C8582E; } .r6 { --rc: #A33B3B; }
 .charts { display: grid; grid-template-columns: 1.15fr 1fr; gap: 18px; margin-top: 18px; }
 .chart h3 { font-size: 17px; margin-bottom: 4px; }
 .chart p.muted { margin: 0 0 14px; font-size: 13.5px; }
