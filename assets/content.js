@@ -676,7 +676,7 @@ window.CONTENT = {
    "src": "final"
   },
   {
-   "title": "A Lama Is Not An Alpaca",
+   "title": "A Llama Is Not An Alpaca",
    "author": "Karen Jameson",
    "year": "2023",
    "illustrator": "Lorna Scobie",
