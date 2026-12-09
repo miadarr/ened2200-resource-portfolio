@@ -1,15 +1,15 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Girls Can Ski! – reader</title>
-<style>
-*{box-sizing:border-box}html,body{margin:0;height:100%;background:#1F2A44;font-family:Inter,system-ui,sans-serif;color:#fff}
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:linear-gradient(135deg,#FFE3EE,#EADFFB 55%,#DDF3EA);font-family:Nunito,system-ui,sans-serif;color:#5B4A86}
 .wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px}
 .stage{flex:1;min-height:0;display:flex;align-items:center;gap:12px;width:100%;justify-content:center}
-.book{height:100%;display:flex;filter:drop-shadow(0 16px 24px rgba(0,0,0,.45));cursor:pointer}
+.book{height:100%;display:flex;filter:drop-shadow(0 12px 20px rgba(91,74,134,.28));cursor:pointer}
 .book img{height:100%;width:auto;max-width:44vw;background:#fff;display:block}
 .book.single img{max-width:86vw}
-.nav{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.nav{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(91,74,134,.25);background:rgba(255,255,255,.7);color:#5B4A86;font-size:28px;line-height:1;cursor:pointer}
 .nav:disabled{opacity:.3;cursor:default}
 .bar{display:flex;gap:12px;align-items:center;font-size:14px;width:min(640px,100%)}
-.prog{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.15);overflow:hidden}.prog span{display:block;height:100%;background:linear-gradient(90deg,#F3A712,#E4572E);transition:width .3s}
+.prog{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.7);overflow:hidden}.prog span{display:block;height:100%;background:linear-gradient(90deg,#F7A8C4,#B9A3EE);transition:width .3s}
 </style></head><body><div class="wrap">
 <div class="stage"><button class="nav" id="p" aria-label="Previous page">‹</button><div class="book" id="b"></div><button class="nav" id="n" aria-label="Next page">›</button></div>
 <div class="bar"><span id="l"></span><div class="prog"><span id="g"></span></div></div></div>
