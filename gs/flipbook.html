@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Girls Can Ski! – reader</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#1F2A44;font-family:Inter,system-ui,sans-serif;color:#fff}
+.wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px}
+.stage{flex:1;min-height:0;display:flex;align-items:center;gap:12px;width:100%;justify-content:center}
+.book{height:100%;display:flex;filter:drop-shadow(0 16px 24px rgba(0,0,0,.45));cursor:pointer}
+.book img{height:100%;width:auto;max-width:44vw;background:#fff;display:block}
+.book.single img{max-width:86vw}
+.nav{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.nav:disabled{opacity:.3;cursor:default}
+.bar{display:flex;gap:12px;align-items:center;font-size:14px;width:min(640px,100%)}
+.prog{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.15);overflow:hidden}.prog span{display:block;height:100%;background:linear-gradient(90deg,#F3A712,#E4572E);transition:width .3s}
+</style></head><body><div class="wrap">
+<div class="stage"><button class="nav" id="p" aria-label="Previous page">‹</button><div class="book" id="b"></div><button class="nav" id="n" aria-label="Next page">›</button></div>
+<div class="bar"><span id="l"></span><div class="prog"><span id="g"></span></div></div></div>
+<script>
+const N=16, src=i=>'../assets/picture-book/page-'+String(i).padStart(2,'0')+'.jpg';
+let steps=[], i=0;
+function build(){const wide=innerWidth>=760; steps=[[1]]; if(wide){for(let k=2;k<N;k+=2)steps.push(k+1<=N-1?[k,k+1]:[k]); if(N%2===0)steps.push([N]);}else{for(let k=2;k<=N;k++)steps.push([k]);}
+ i=Math.min(i,steps.length-1); draw();}
+function draw(){const s=steps[i], b=document.getElementById('b'); b.className='book'+(s.length===1?' single':''); b.replaceChildren(...s.map(n=>{const im=new Image(); im.src=src(n); im.alt='Page '+n+' of Girls Can Ski!'; return im;}));
+ document.getElementById('l').textContent=(s.length>1?'Pages '+s[0]+'–'+s[1]:'Page '+s[0])+' of '+N;
+ document.getElementById('g').style.width=(s[s.length-1]/N*100)+'%'; document.getElementById('p').disabled=i===0; document.getElementById('n').disabled=i===steps.length-1;
+ (steps[i+1]||[]).forEach(n=>{new Image().src=src(n)});}
+const go=d=>{i=Math.max(0,Math.min(steps.length-1,i+d));draw();};
+document.getElementById('p').onclick=()=>go(-1); document.getElementById('n').onclick=()=>go(1);
+document.getElementById('b').onclick=e=>go(e.offsetX<e.currentTarget.clientWidth/2?-1:1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
+let x0=null; addEventListener('touchstart',e=>x0=e.touches[0].clientX); addEventListener('touchend',e=>{if(x0===null)return; const dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40)go(dx<0?1:-1); x0=null;});
+addEventListener('resize',build); build();
+</script></body></html>
