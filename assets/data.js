@@ -52,5 +52,5 @@ window.PORTFOLIO = {
   pictureBook: { title: "", blurb: "", link: "", cover: "" },   // due in class Tue, Dec 8
 
   /* ---------- 8. Book Study Group Presentation ---------- */
-  bookStudy: { topic: "", group: [], slides: "", handout: "", books: [] }  // presented Mon, Dec 14
+  bookStudy: { topic: "Women Empowerment in Children’s Literature", group: ["Mia", "Cata", "Caroline", "Caitlin", "Grace"], slides: "https://www.canva.com/design/DAHcs1seZpo/YIw4Qbbv9I6gCMCGmhn5yQ/view", handout: "", books: [] }  // presented Mon, Dec 14
 };

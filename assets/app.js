@@ -339,12 +339,19 @@
     return `<div class="page">
       <header class="page-head"><p class="eyebrow">Tab 8</p><h1>Book Study Group Presentation</h1><p class="lede">${has(bs.topic) ? `Topic: <strong>${esc(bs.topic)}</strong>. ` : ""}An in-depth group study of 5–6 books on one topic, covering why we chose the topic, how we selected the books, and the course criteria we used.</p>
         ${has(bs.group) ? `<p class="muted" style="margin-top:10px">Group: ${esc(bs.group.join(", "))}</p>` : ""}</header>
+      ${canvaEmbed(bs.slides)}
       ${any ? `<div class="grid g2">
-          <div class="card"><p class="eyebrow">Slides</p><h3>Presentation</h3>${has(bs.slides) ? `<p style="margin:14px 0 0"><a class="btn primary" href="${esc(bs.slides)}" target="_blank" rel="noopener">Open slides ↗</a></p>` : `<p class="muted">To be added.</p>`}</div>
+          <div class="card"><p class="eyebrow">Slides</p><h3>Presentation</h3>${has(bs.slides) ? `<p style="margin:14px 0 0"><a class="btn primary" href="${esc(bs.slides)}" target="_blank" rel="noopener">Open slides in Canva ↗</a></p>` : `<p class="muted">To be added.</p>`}</div>
           <div class="card"><p class="eyebrow">Handout</p><h3>Handout</h3>${has(bs.handout) ? `<p style="margin:14px 0 0"><a class="btn" href="${esc(bs.handout)}" target="_blank" rel="noopener">Open handout ↗</a></p>` : `<p class="muted">To be added.</p>`}</div>
         </div>${has(bs.books) ? `<section class="section"><h2>Books in Our Study</h2><ol class="qlist" style="--c:#B08D3C">${bs.books.map((t) => `<li><span>${esc(t)}</span></li>`).join("")}</ol></section>` : ""}`
         : placeholder("Coming Monday, December 14", "We present on Dec 14. The slides and handout will be linked here once they’re finished.", "🎤")}
     </div>`;
+  }
+  function canvaEmbed(url) {
+    const m = has(url) && url.match(/canva\.com\/design\/([\w-]+)\/([\w-]+)/);
+    if (!m) return "";
+    const src = `https://www.canva.com/design/${m[1]}/${m[2]}/view?embed`;
+    return `<section style="margin-bottom:28px"><div style="position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(31,42,68,.18);border:1px solid var(--rule);background:var(--paper-2)"><iframe src="${esc(src)}" title="Book Study presentation slides" loading="lazy" allowfullscreen allow="fullscreen" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p class="muted" style="font-size:13px;margin:10px 0 0">Use the arrows to flip through the slides, or open them full screen in Canva.</p></section>`;
   }
   const view404 = () => `<div class="page"><h1>Page not found</h1><p class="lede"><a href="#/">Back to the title page</a></p></div>`;
 
