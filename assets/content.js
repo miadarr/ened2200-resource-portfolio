@@ -834,6 +834,24 @@ window.CONTENT = {
  "leF": "What stands out to me the most is that Steptoe removes the part of Cinderela that usually makes the story feel passive. There is no fairy godmother and no magic makeover, and the heroine is not rescued from a life of servitude. Nyasha earns her ending because of who she already is. I find this more meaningful than the Perrault version, where Cinderella’s reward depends on a dress and a slipper. Because steptoe makes both sisters beautiful, the king’s choice cannot be about looks, so the story clearly shows that the character is what counts. I also like that the king tests the sisters himself by taking on different forms. This makes him more thoughtful than the prince in most versions, who falls for a girl after one dance. He is looking for a partner who is kind when she thinks no one important is watching, which feels like a more realistic lesson about relationships. The illustrations are another unique feature. Steptoe based them on Great Zimbabwe and the real plants and animals of the region, and the characters are drawn with dignity and detail. For many readers, especially in 1987, it was rare to see a fairy tale with Black heroine and a royal African setting presented as beautiful and majestic. I think this is the book’s biggest contribution to social awareness. It challenges the idea that fairy tales and royalty belong only to European cultures, and shows children of color that they can see themselves as heroes in these stories. It also introduces readers to Zimbabwean culture and Shona names without treating them as exotic. Finally, the story raises the issue of how we treat people who seem unimportant, like a hungry child or old woman. Manyara is kind only when it benefits her, and that is what leads to her downfall. I think this message about showing respect and generosity to everyone, regardless of their status, is just as relevant today as when the book was written."
 };
 window.CONTENT.ldgNotes = {
+ "el-deafo": {
+  "date": "9/3",
+  "items": [
+   {
+    "h": "Themes and reactions",
+    "a": [
+     "Friendship and belonging",
+     "Disability and inclusion",
+     "Overcoming challenges",
+     "I like the graphic novel format, it was engaging",
+     "Pictures help you get a sense of what hearing loss is actually like",
+     "Superhero identity shows self confidence",
+     "Realistic: shows the challenges of childhood friendships",
+     "Learns to view her weaknesses as strengths"
+    ]
+   }
+  ]
+ },
  "refugee": {
   "date": "12/3",
   "items": [
