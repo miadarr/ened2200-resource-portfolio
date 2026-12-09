@@ -21,11 +21,10 @@
     { n: 1, key: "", title: "Title Page", c: "#F3A712", desc: "Name, course, date of submission, and LDG group members." },
     { n: 2, key: "contents", title: "Table of Contents", c: "#E4572E", desc: "Every component of the portfolio, with links." },
     { n: 3, key: "novels", title: "Literature Discussions", c: "#2A9D8F", desc: "Notes and questions for every novel discussed in LDGs — each on its own page." },
-    { n: 4, key: "optional", title: "Optional Materials", c: "#8E5572", desc: "Dated class notes, quizzes, and a library of every course reading." },
-    { n: 5, key: "le", title: "Learning Experiences", c: "#3D5A98", desc: "Original Learning Experiences A–F, in alphabetical order, each on its own tab." },
-    { n: 6, key: "reading-record", title: "Reading Record", c: "#6A994E", desc: "Reading records for all 30 picture books, starting with the numbered list." },
-    { n: 7, key: "picture-book", title: "Picture Book", c: "#D9668C", desc: "My original picture book, Girls Can Ski!, with a page-turning reader." },
-    { n: 8, key: "book-study", title: "Book Study Presentation", c: "#B08D3C", desc: "Book Study Group presentation slides and handout." }
+    { n: 4, key: "le", title: "Learning Experiences", c: "#3D5A98", desc: "Original Learning Experiences A–F, in alphabetical order, each on its own tab." },
+    { n: 5, key: "reading-record", title: "Reading Record", c: "#6A994E", desc: "Reading records for all 30 picture books, starting with the numbered list." },
+    { n: 6, key: "picture-book", title: "Picture Book", c: "#D9668C", desc: "My original picture book, Girls Can Ski!, with a page-turning reader." },
+    { n: 7, key: "book-study", title: "Book Study Presentation", c: "#B08D3C", desc: "Book Study Group presentation slides and handout." }
   ];
   const secByKey = Object.fromEntries(SECTIONS.map((s) => [s.key, s]));
 
@@ -110,11 +109,10 @@
     const subs = {
       novels: P.novels.map((n) => [n.title.split(" · ")[0], `#/novels/${n.id}`]),
       le: LES.map((l) => [`${l.id.toUpperCase()} · ${l.short}`, `#/le/${l.id}`]),
-      "reading-record": [["Numbered list of all 30 books", "#/reading-record"], ...RR.slice(0, 3).map((b) => [`${b.n}. ${b.title}`, `#/reading-record/${b.n}`]), ["…", "#/reading-record"]],
-      optional: [["Quizzes", "#/optional"], ["Class notes", "#/optional"], ["Course readings library", "#/optional#readings"], ["Rating scale", "#/optional#scale"]]
+      "reading-record": [["Numbered list of all 30 books", "#/reading-record"], ...RR.slice(0, 3).map((b) => [`${b.n}. ${b.title}`, `#/reading-record/${b.n}`]), ["…", "#/reading-record"]]
     };
     return `<div class="page">
-      <header class="page-head"><p class="eyebrow">Tab 2</p><h1>Table of Contents</h1><p class="lede">All eight components of the portfolio, numbered to match the course’s Resource Portfolio guidance. Select any component to open it.</p></header>
+      <header class="page-head"><p class="eyebrow">Tab 2</p><h1>Table of Contents</h1><p class="lede">All seven components of the portfolio, numbered to match the course’s Resource Portfolio guidance. Select any component to open it.</p></header>
       <ol class="toc">${SECTIONS.map((s) => `<li style="--c:${s.c}"><a href="#/${s.key}"><span class="big">${String(s.n).padStart(2, "0")}</span><div><h3>${esc(s.title)}</h3><p>${esc(s.desc)}</p>${subs[s.key] ? `<div class="subs">${subs[s.key].map(([t]) => `<span class="chip">${esc(t)}</span>`).join("")}</div>` : ""}</div><span class="tab">Tab ${s.n}</span></a></li>`).join("")}</ol>
     </div>`;
   }
@@ -156,36 +154,9 @@
       <section class="section">${has(n.notes) ? `<div class="prose no-drop">${paras(n.notes)}</div>` : placeholder("Notes coming soon", `My notes from the ${n.date} discussion of ${n.title} will be added here.`)}</section>`;
   }
 
-  const READINGS = [
-    ["Week 1", ["Temple, C., Martinez, M., & Yokota, J. (2019). Children’s books in children’s hands (pp. 1–21). Pearson.", "Kiefer, B. Z., Tyson, C. A., Barger, B. P., Patrick, L., & Reilly-Sanders, E. (2019). Knowing children’s literature (pp. 1–26). In Charlotte Huck’s children’s literature: A brief guide. McGraw-Hill."]],
-    ["Week 2", ["Derman-Sparks, L., & Edwards, J. O. (2019). Understanding anti-bias education. Young Children, 74(5), 6–12.", "Bishop, R. S. (1990). Children’s books and parallel cultures. Proceedings of the 14th Annual Reading Conference (pp. 11–20). CSU San Bernardino.", "Myers, C. (2014, March 16). The apartheid of children’s literature. The New York Times."]],
-    ["Week 3", ["Bishop, R. S. (2017, June 26). 2017 CSK–Virginia Hamilton Award acceptance speech. The Horn Book.", "Hoffman, J., Teale, W., & Yokota, J. (2015). The book matters! Choosing complex literary text for literary discussion. Young Children, 70(4), 8–15.", "Appendix E – The history of children’s literature.", "Millner, D. (2018, March 10). Black kids don’t want to read about Harriet Tubman all the time. The New York Times.", "McNair, J. (2018, July 23). Reflections on Black children’s literature: A historical perspective. The Horn Book."]],
-    ["Week 4", ["Quast, E., & Bazemore-Bertrand, S. (2019). Exploring economic diversity through picture books. The Reading Teacher, 73(2), 219–222."]],
-    ["Week 5", ["Temple et al. (2019). Chapter 3 – Picturebooks.", "Lambert, M. D. (2015). Reading picture books with children. Charlesbridge.", "McNair, J., & Hoover, H. (2021). Design elements in picture books: What they are and why they are important. Young Children, 76(3), 14–22."]],
-    ["Week 6", ["Collins, M. (2023). Beyond questions: A fellowship of opportunities for fostering preschoolers’ story comprehension. The Reading Teacher, 76(4), 400–411.", "Pantaleo, S. (2018). Learning about and through picturebook artwork. The Reading Teacher, 71(5), 557–567."]],
-    ["Week 7", ["Temple et al. (2019). Chapter 6 – Poetry for children.", "Salas, L., & Wong, J. (2018). Empower your students with poetry. Journal of Children’s Literature, 44(1), 33–39."]],
-    ["Week 8", ["Temple et al. (2019). Chapter 7 – Traditional literature.", "Baldwin, K. (2018). The power of using international picture books with young children. Young Children, 73(2), 74–80."]],
-    ["Week 9", ["Temple et al. (2019). Chapter 8 – Modern fantasy & science fiction."]],
-    ["Week 10", ["Temple et al. (2019). Literature representing diverse perspectives (pp. 84–118).", "Smith-D’Arezzo, W. (2018). Supporting adopted children and their families: Using picture books to tell the stories of adoption. Young Children.", "Meese, R. L. (2012). Modern family: Adoption and foster care in children’s literature. The Reading Teacher, 66(2), 129–137.", "Maton, R. M., et al. (2022). Far apart, close in heart: Exploring representations of familial incarceration in children’s picture books. Journal of Children’s Literature, 48(2), 19–32."]],
-    ["Week 11", ["Temple et al. (2019). Chapter 11 – Nonfiction.", "Stewart, M., & Correia, M. (2021). Introducing 5 kinds of nonfiction books. In 5 Kinds of Nonfiction (pp. 10–21). Stenhouse.", "Young, T. A., Ricks, P. H., & MacKay, K. L. (2023). Engaging students with expository books through interactive read-alouds. The Reading Teacher, 77(1), 6–15.", "Collins, M. F., & Schickedanz, J. A. (2024). Sharing informational books with preschoolers. In So much more than the ABC’s (pp. 81–98). NAEYC."]],
-    ["Week 12", ["Husband, T. (2019). Using multicultural picture books to promote racial justice in urban early childhood literacy classrooms. Urban Education, 54(8), 1058–1084.", "Temple et al. (2019). Chapter 10 – Historical fiction."]],
-    ["Week 13", ["Libnoch, H. A., & Ridley, J. (2020). Using picture books about refugees. Young Children, 75(5), 28–35.", "Kwon, J., & Sun, W. (2021). Transnational lives of Asian immigrant children in multicultural picture books. Young Children, 76(3), 24–31."]],
-    ["Week 15", ["Temple et al. (2019). Chapter 9 – Contemporary realistic fiction."]]
-  ];
-  function viewOptional() {
-    return `<div class="page">
-      <header class="page-head"><p class="eyebrow">Tab 4 · Optional</p><h1>Optional Materials</h1><p class="lede">Dated notes from in-class work, plus reference tools I’ll keep using after the course: a library of every course reading and the rating scale used in my Reading Record.</p></header>
-      <section><h2>Class Notes &amp; Quizzes</h2><div class="grid g2" style="margin-top:18px">${P.optional.map((o) => `<div class="card"><p class="eyebrow">${esc(o.date)}</p><h3>${esc(o.title)}</h3>${has(o.text) ? `<p class="prose no-drop" style="font-size:16px;margin-top:10px">${esc(o.text)}</p>` : `<p class="muted" style="margin:10px 0 0;font-size:14.5px">Notes to be added.</p>`}${has(o.link) ? `<p style="margin:14px 0 0"><a class="btn" href="${esc(o.link)}" target="_blank" rel="noopener">Open ↗</a></p>` : ""}</div>`).join("")}</div></section>
-      <section class="section" id="scale"><h2>Reading Record Rating Scale</h2><p class="muted" style="margin:6px 0 18px">Every picture book gets a 1–6 rating in four areas (content, writing style, illustrations, overall), based on The Horn Book’s scale.</p>
-        <div class="scale">${[1, 2, 3, 4, 5, 6].map((r) => `<div class="r${r}"><b>${r}</b>${esc(RATING[r])}</div>`).join("")}</div></section>
-      <section class="section" id="readings"><h2>Course Readings Library</h2><p class="muted" style="margin:6px 0 18px">Every assigned reading from the ENED 2200 syllabus, by week, so I can come back to them later.</p>
-        <details class="card" open><summary>All readings (${READINGS.reduce((a, w) => a + w[1].length, 0)})</summary><div class="readings">${READINGS.map(([wk, items]) => `<div class="reading"><span class="wk">${wk}</span><div>${items.map((t) => `<p>${esc(t)}</p>`).join("")}</div></div>`).join("")}</div></details></section>
-    </div>`;
-  }
-
   function viewLEs() {
     return `<div class="page">
-      <header class="page-head"><p class="eyebrow">Tab 5</p><h1>Learning Experiences</h1><p class="lede">My original Learning Experiences, in alphabetical order, each in its own section. Each one explores literature and literary activities that build on the course content.</p></header>
+      <header class="page-head"><p class="eyebrow">Tab 4</p><h1>Learning Experiences</h1><p class="lede">My original Learning Experiences, in alphabetical order, each in its own section. Each one explores literature and literary activities that build on the course content.</p></header>
       <div class="le-grid">${LES.map((l) => `<a class="le-card" href="#/le/${l.id}" style="--c:${l.c}"><span class="le-letter">${l.id.toUpperCase()}</span><h3>${esc(l.title)}</h3><p>${esc(l.desc)}</p><div class="foot"><span class="chip">${esc(l.due)}</span>${l.done ? `<span class="chip done">✓ ${l.id === "b" ? "Complete" : "Submitted"}</span>` : ""}</div></a>`).join("")}</div>
     </div>`;
   }
@@ -282,7 +253,7 @@
     const allYears = []; for (let y = ymin; y <= ymax; y++) allYears.push(y);
     const usedRatings = [...new Set(RR.flatMap((b) => ["content", "style", "illus", "overall"].map((k) => b[k].rating)))].sort();
     return `<div class="page">
-      <header class="page-head"><p class="eyebrow">Tab 6</p><h1>Reading Record</h1><p class="lede">Reviews of ${RR.length} picture books. Each book is rated 1–6 for content, writing style, illustrations, and overall, using a scale based on The Horn Book’s. The numbered list comes first, and every book has its own page.</p></header>
+      <header class="page-head"><p class="eyebrow">Tab 5</p><h1>Reading Record</h1><p class="lede">Reviews of ${RR.length} picture books. Each book is rated 1–6 for content, writing style, illustrations, and overall, using a scale based on The Horn Book’s. The numbered list comes first, and every book has its own page.</p></header>
       <div class="stats" style="margin-top:0">
         <div class="stat" style="--c:#6A994E"><i></i><b>${RR.length}</b><span>picture books</span></div>
         <div class="stat" style="--c:#F3A712"><i></i><b>${sinceCount}</b><span>published after 2010</span></div>
@@ -360,7 +331,7 @@
       return `<div class="page">
       <header class="page-head pb-head">
         <img class="pb-cover" src="${src(1)}" alt="Cover of ${esc(pb.title)}">
-        <div><p class="eyebrow">Tab 7 · My Picture Book</p><h1>${esc(pb.title)}</h1><p class="who-line">Written by ${esc(P.student)}</p><p class="lede">${esc(pb.blurb)}</p>
+        <div><p class="eyebrow">Tab 6 · My Picture Book</p><h1>${esc(pb.title)}</h1><p class="who-line">Written by ${esc(P.student)}</p><p class="lede">${esc(pb.blurb)}</p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn primary" href="#/picture-book#flip">📖 Read the book</a>${has(pb.pdf) ? `<a class="btn" href="${esc(pb.pdf)}" download>⬇ Download PDF</a>` : ""}</div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:16px"><span class="chip">${pb.pages} pages</span>${has(pb.shared) ? `<span class="chip">Shared in class · ${esc(pb.shared)}</span>` : ""}</div></div>
       </header>
@@ -377,7 +348,7 @@
     </div>`;
     }
     return `<div class="page">
-      <header class="page-head"><p class="eyebrow">Tab 7</p><h1>${has(pb.title) ? esc(pb.title) : "My Picture Book"}</h1><p class="lede">${has(pb.blurb) ? esc(pb.blurb) : "An original picture book I wrote for this course."}</p></header>
+      <header class="page-head"><p class="eyebrow">Tab 6</p><h1>${has(pb.title) ? esc(pb.title) : "My Picture Book"}</h1><p class="lede">${has(pb.blurb) ? esc(pb.blurb) : "An original picture book I wrote for this course."}</p></header>
       ${has(pb.link) ? videoEmbed(pb.link, pb.title || "My picture book") : placeholder("Coming soon", "A digital copy of my picture book will be added here.", "📖")}
     </div>`;
   }
@@ -419,7 +390,7 @@
   function viewBookStudy() {
     const bs = P.bookStudy, any = has(bs.topic) || has(bs.slides) || has(bs.handout) || has(bs.books);
     return `<div class="page">
-      <header class="page-head"><p class="eyebrow">Tab 8</p><h1>Book Study Group Presentation</h1><p class="lede">${has(bs.topic) ? `Topic: <strong>${esc(bs.topic)}</strong>. ` : ""}An in-depth group study of 5–6 books on one topic, covering why we chose the topic, how we selected the books, and the course criteria we used.</p>
+      <header class="page-head"><p class="eyebrow">Tab 7</p><h1>Book Study Group Presentation</h1><p class="lede">${has(bs.topic) ? `Topic: <strong>${esc(bs.topic)}</strong>. ` : ""}An in-depth group study of 5–6 books on one topic, covering why we chose the topic, how we selected the books, and the course criteria we used.</p>
         ${has(bs.group) ? `<p class="muted" style="margin-top:10px">Group: ${esc(bs.group.join(", "))}</p>` : ""}</header>
       ${canvaEmbed(bs.slides)}
       ${any ? `<div class="grid g2">
@@ -452,7 +423,6 @@
       case "": html = viewHome(); break;
       case "contents": html = viewContents(); title = "Table of Contents"; break;
       case "novels": html = parts[1] ? viewNovel(parts[1]) : viewNovels(); title = parts[1] ? (P.novels.find((n) => n.id === parts[1]) || {}).title : "Literature Discussions"; break;
-      case "optional": html = viewOptional(); title = "Optional Materials"; break;
       case "le": html = parts[1] && LE_VIEWS[parts[1]] ? LE_VIEWS[parts[1]]() : viewLEs(); title = parts[1] ? `Learning Experience ${parts[1].toUpperCase()}` : "Learning Experiences"; break;
       case "reading-record": html = parts[1] ? viewRecord(parts[1]) : viewRR(); title = parts[1] ? (RR.find((b) => b.n === +parts[1]) || {}).title : "Reading Record"; break;
       case "picture-book": html = viewPictureBook(); title = "Picture Book"; break;

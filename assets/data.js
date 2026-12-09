@@ -39,15 +39,7 @@ window.PORTFOLIO = {
     { id: "refugee", title: "Refugee", author: "Alan Gratz", date: "Thu, Dec 3", week: "Week 15 · Final LDG", theme: "Newcomers & transnational lives", notes: [] }
   ],
 
-  /* ---------- 4. Optional materials ---------- */
-  optional: [
-    { title: "Quiz #1", date: "Thu, Oct 8", text: "", link: "" },
-    { title: "Quiz #2", date: "Thu, Nov 12", text: "", link: "" },
-    { title: "Lambert Chapter Notes", date: "Thu, Sep 24", text: "", link: "" },
-    { title: "Blog Blitz", date: "Tue, Sep 15", text: "", link: "" }
-  ],
-
-  /* ---------- 5. Learning Experiences (extra links) ---------- */
+  /* ---------- 4. Learning Experiences (extra links) ---------- */
   leB: {
     title: "Reflection on The Lorax by Dr. Seuss",
     pdf: "assets/docs/learning-experience-b.pdf",
@@ -57,7 +49,7 @@ window.PORTFOLIO = {
   leD: { video: "assets/media/poem-performance.mp4", poster: "assets/media/poem-poster.jpg", poem: "Homework! Oh, Homework!", poet: "Jack Prelutsky" },
   leE: { video: "" },                        // Link to the trailer video (YouTube, Drive, etc.)
 
-  /* ---------- 7. Picture Book ---------- */
+  /* ---------- 6. Picture Book ---------- */
   pictureBook: {
     title: "Girls Can Ski!",
     blurb: "Lucy is a brand-new skier on a mountain full of women and girls who race, turn, and teach. When she falls, she gets back up, and finds out she’s already a skier.",
@@ -87,6 +79,6 @@ window.PORTFOLIO = {
     ]
   },
 
-  /* ---------- 8. Book Study Group Presentation ---------- */
+  /* ---------- 7. Book Study Group Presentation ---------- */
   bookStudy: { topic: "Women Empowerment in Children’s Literature", group: ["Mia", "Cata", "Caroline", "Caitlin", "Grace"], slides: "https://www.canva.com/design/DAHcs1seZpo/YIw4Qbbv9I6gCMCGmhn5yQ/view", handout: "", books: [] }  // presented Mon, Dec 14
 };

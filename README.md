@@ -11,7 +11,6 @@ Almost everything you need to edit is in **`assets/data.js`**:
 | Date of submission | `submitted` |
 | LDG group member names | `ldgGroup: ["Name", "Name"]` |
 | Notes for each novel | `novels[...].notes: ["paragraph one", "paragraph two"]` |
-| Quiz / class notes | `optional[...].text` and `.link` |
 | LE B reflection | `leB.title`, `leB.text` (separate paragraphs with a blank line) |
 | Poem / trailer videos | `leD.video`, `leE.video` (YouTube or Google Drive link) |
 | Picture book | `pictureBook.title`, `.blurb`, `.link` (PDF, YouTube, or Drive), `.cover` |
