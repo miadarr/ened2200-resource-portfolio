@@ -204,6 +204,19 @@
     b: () => leShell("b", has(P.leB.text) ? `<p class="lede">Rereading a childhood favorite, <em>The Lorax</em>, through the lens of my Corporate Social Responsibility course.</p>
       <div class="table-wrap" style="margin:26px 0 6px"><table class="kv"><tr><th>Book</th><td><em>The Lorax</em> by Dr. Seuss</td></tr><tr><th>University course</th><td>Corporate Social Responsibility</td></tr><tr><th>Ideas explored</th><td>Externalities · sustainability · stakeholder advocates</td></tr></table></div>
       ${has(P.leB.pdf) ? `<p style="margin:16px 0 0"><a class="btn" href="${esc(P.leB.pdf)}" target="_blank" rel="noopener">📄 View original (PDF)</a></p>` : ""}
+      <section class="section"><h2>My Slide</h2><p class="muted" style="margin:6px 0 18px">The informational slide I made to share this Learning Experience.</p>
+        <div class="lorax-slide" role="img" aria-label="Slide: The Lorax and Corporate and Social Responsibility">
+          <h3>The Lorax and Corporate and Social Responsibility</h3>
+          <div class="ls-cols">
+            <div><b>The Course:</b><ul><li>CSR: shows how businesses balance making money, environmental impact, and stakeholder interests</li><li>The challenge is evaluating trade offs beyond financial performance</li></ul></div>
+            <div><b>The Lorax:</b><ul><li>Not just a silly Dr. Suess Book!</li><li>The Once-ler builds a thriving business by harvesting Truffula Trees</li><li>He ignores the Lorax’s warnings about resource depletion</li></ul></div>
+            <div><b>Deepening my Learning:</b><ul><li>Pollutants harm animals without appearing on a company’s balance sheet</li><li>Stakeholder theory: Lorax represents those who do not have a voice</li><li>Sustainability: Destroying the last tree ruins the business</li></ul></div>
+            <img src="assets/docs/lorax-cover.jpg" alt="Cover of The Lorax by Dr. Seuss">
+          </div>
+          <p class="ls-take"><b>Key Takeaway:</b> Sustainability is not just ethical, but is key to long term business success!</p>
+        </div>
+        ${has(P.leB.slide) ? `<p style="margin:14px 0 0"><a class="btn" href="${esc(P.leB.slide)}" download>⬇ Download slide (PowerPoint)</a></p>` : ""}
+      </section>
       <article class="essay-block">${has(P.leB.title) ? `<h2>${esc(P.leB.title)}</h2>` : ""}<div class="prose">${paras(P.leB.text.split(/\n\s*\n/))}</div></article>` : placeholder("Coming soon", "My reflection on one book that deepens my learning in a university course will go here once it’s complete (due date to be confirmed).")),
     c: () => { const d = C.leC; return leShell("c", `
       <div class="table-wrap" style="margin-bottom:30px"><table class="kv"><tr><th>Picture book</th><td><em>A Different Pond</em> by Bao Phi, illustrated by Thi Bui</td></tr><tr><th>Grade level</th><td>3rd Grade</td></tr><tr><th>Focus</th><td>Inferential thinking and high-cognitive-demand discussion language</td></tr></table></div>
