@@ -24,7 +24,7 @@
     { n: 4, key: "optional", title: "Optional Materials", c: "#8E5572", desc: "Dated class notes, quizzes, and a library of every course reading." },
     { n: 5, key: "le", title: "Learning Experiences", c: "#3D5A98", desc: "Original Learning Experiences A–F, in alphabetical order, each on its own tab." },
     { n: 6, key: "reading-record", title: "Reading Record", c: "#6A994E", desc: "Reading records for all 30 picture books, starting with the numbered list." },
-    { n: 7, key: "picture-book", title: "Picture Book", c: "#D9668C", desc: "My original picture book." },
+    { n: 7, key: "picture-book", title: "Picture Book", c: "#D9668C", desc: "My original picture book, Girls Can Ski!, with a page-turning reader." },
     { n: 8, key: "book-study", title: "Book Study Presentation", c: "#B08D3C", desc: "Book Study Group presentation slides and handout." }
   ];
   const secByKey = Object.fromEntries(SECTIONS.map((s) => [s.key, s]));
@@ -328,11 +328,66 @@
 
   function viewPictureBook() {
     const pb = P.pictureBook;
-    return `<div class="page">
-      <header class="page-head"><p class="eyebrow">Tab 7</p><h1>${has(pb.title) ? esc(pb.title) : "My Picture Book"}</h1><p class="lede">${has(pb.blurb) ? esc(pb.blurb) : "An original picture book I wrote for this course, a chance to live through the trials, tribulations, and thought processes that writers go through."}</p></header>
-      ${has(pb.link) || has(pb.cover) ? `<div class="grid g2" style="align-items:center">${has(pb.cover) ? `<img src="${esc(pb.cover)}" alt="Cover of ${esc(pb.title)}" style="border-radius:14px;box-shadow:var(--shadow)">` : ""}<div>${has(pb.link) ? (/\.pdf$/i.test(pb.link) ? `<iframe src="${esc(pb.link)}" title="${esc(pb.title)}" style="width:100%;height:640px;border:1px solid var(--rule);border-radius:14px"></iframe><p><a class="btn primary" href="${esc(pb.link)}" target="_blank" rel="noopener">Open the book ↗</a></p>` : videoEmbed(pb.link, pb.title || "My picture book")) : ""}</div></div>`
-        : placeholder("Coming Tuesday, December 8", "My picture book will be shared in class on Dec 8. A digital copy (scanned PDF or video read-aloud) will be added here.", "📖")}
+    if (pb.pages) {
+      const src = (n) => `${pb.dir}page-${String(n).padStart(2, "0")}.jpg`;
+      return `<div class="page">
+      <header class="page-head pb-head">
+        <img class="pb-cover" src="${src(1)}" alt="Cover of ${esc(pb.title)}">
+        <div><p class="eyebrow">Tab 7 · My Picture Book</p><h1>${esc(pb.title)}</h1><p class="who-line">Written by ${esc(P.student)}</p><p class="lede">${esc(pb.blurb)}</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px"><a class="btn primary" href="#/picture-book#flip">📖 Read the book</a>${has(pb.pdf) ? `<a class="btn" href="${esc(pb.pdf)}" download>⬇ Download PDF</a>` : ""}</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:16px"><span class="chip">${pb.pages} pages</span>${has(pb.shared) ? `<span class="chip">Shared in class · ${esc(pb.shared)}</span>` : ""}</div></div>
+      </header>
+      <section class="flip" id="flip" aria-label="${esc(pb.title)} page viewer">
+        <div class="flip-stage">
+          <button class="flip-nav" id="flipPrev" aria-label="Previous page">‹</button>
+          <div class="flip-book" id="flipBook" aria-live="polite"></div>
+          <button class="flip-nav" id="flipNext" aria-label="Next page">›</button>
+        </div>
+        <div class="flip-bar"><span id="flipCount"></span><div class="flip-progress"><span id="flipProg"></span></div><button class="flip-full" id="flipFull" aria-label="Full screen">⤢</button></div>
+        <div class="flip-thumbs" id="flipThumbs">${Array.from({ length: pb.pages }, (_, i) => `<button data-p="${i + 1}" aria-label="Go to page ${i + 1}"><img src="${pb.dir}thumbs/page-${String(i + 1).padStart(2, "0")}.jpg" alt="" loading="lazy"><span>${i === 0 ? "Cover" : i + 1}</span></button>`).join("")}</div>
+      </section>
+      <p class="muted" style="font-size:12.5px;margin-top:12px;text-align:center">Tip: use <span class="kbd">←</span> <span class="kbd">→</span> to turn pages.</p>
     </div>`;
+    }
+    return `<div class="page">
+      <header class="page-head"><p class="eyebrow">Tab 7</p><h1>${has(pb.title) ? esc(pb.title) : "My Picture Book"}</h1><p class="lede">${has(pb.blurb) ? esc(pb.blurb) : "An original picture book I wrote for this course."}</p></header>
+      ${has(pb.link) ? videoEmbed(pb.link, pb.title || "My picture book") : placeholder("Coming soon", "A digital copy of my picture book will be added here.", "📖")}
+    </div>`;
+  }
+  let pbCur = 1;
+  function pbSteps(n) {
+    if (!window.matchMedia("(min-width: 1000px)").matches) return Array.from({ length: n }, (_, i) => [i + 1]);
+    const s = [[1]]; for (let p = 2; p <= n; p += 2) s.push(p + 1 <= n ? [p, p + 1] : [p]); return s;
+  }
+  function bindPB() {
+    const pb = P.pictureBook, book = document.getElementById("flipBook"); if (!book) return;
+    const src = (n) => `${pb.dir}page-${String(n).padStart(2, "0")}.jpg`;
+    const thumbs = [...document.querySelectorAll("#flipThumbs button")];
+    let dir = 0;
+    const draw = () => {
+      const steps = pbSteps(pb.pages), i = steps.findIndex((s) => s.includes(pbCur)), step = steps[i];
+      book.className = "flip-book " + (step.length === 2 ? "spread" : "single") + (dir ? (dir > 0 ? " fwd" : " back") : "");
+      book.innerHTML = step.map((n, k) => `<div class="pg ${step.length === 2 ? (k ? "right" : "left") : ""}"><img src="${src(n)}" alt="Page ${n}: ${esc(pb.pageText[n - 1] || "")}"></div>`).join("");
+      document.getElementById("flipCount").textContent = step.length === 2 ? `Pages ${step[0]}–${step[1]} of ${pb.pages}` : (step[0] === 1 ? `Cover · 1 of ${pb.pages}` : `Page ${step[0]} of ${pb.pages}`);
+      document.getElementById("flipProg").style.width = `${(step[step.length - 1] / pb.pages) * 100}%`;
+      document.getElementById("flipPrev").disabled = i === 0;
+      document.getElementById("flipNext").disabled = i === steps.length - 1;
+      thumbs.forEach((t) => t.classList.toggle("on", step.includes(+t.dataset.p)));
+      const on = thumbs.find((t) => +t.dataset.p === step[0]); if (on) on.parentElement.scrollTo({ left: on.offsetLeft - on.parentElement.clientWidth / 2 + on.clientWidth, behavior: "smooth" });
+      const nxt = steps[i + 1]; if (nxt) nxt.forEach((n) => { new Image().src = src(n); });
+    };
+    const go = (d) => { const steps = pbSteps(pb.pages), i = steps.findIndex((s) => s.includes(pbCur)), j = Math.min(steps.length - 1, Math.max(0, i + d)); if (j === i) return; dir = d; pbCur = steps[j][0]; draw(); };
+    window.__pbGo = go;
+    document.getElementById("flipPrev").onclick = () => go(-1);
+    document.getElementById("flipNext").onclick = () => go(1);
+    thumbs.forEach((t) => (t.onclick = () => { dir = +t.dataset.p >= pbCur ? 1 : -1; pbCur = +t.dataset.p; draw(); }));
+    book.onclick = (e) => { const r = book.getBoundingClientRect(); go(e.clientX - r.left < r.width / 2 ? -1 : 1); };
+    let x0 = null; book.addEventListener("touchstart", (e) => (x0 = e.touches[0].clientX), { passive: true });
+    book.addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1); x0 = null; });
+    const flip = document.getElementById("flip");
+    document.getElementById("flipFull").onclick = () => (document.fullscreenElement ? document.exitFullscreen() : flip.requestFullscreen && flip.requestFullscreen());
+    window.matchMedia("(min-width: 1000px)").onchange = () => { dir = 0; if (document.getElementById("flipBook")) draw(); };
+    draw();
   }
   function viewBookStudy() {
     const bs = P.bookStudy, any = has(bs.topic) || has(bs.slides) || has(bs.handout) || has(bs.books);
@@ -381,6 +436,7 @@
     document.title = (title ? `${title} · ` : "") + `Resource Portfolio · ${P.student}`;
     tabsEl.querySelectorAll("a").forEach((a) => (a.dataset.key === key ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     if (key === "reading-record" && !parts[1]) bindRR();
+    if (key === "picture-book") bindPB();
     document.body.classList.remove("nav-open"); menuBtn.setAttribute("aria-expanded", "false");
     if (anchor) { const el = document.getElementById(anchor); if (el) { el.scrollIntoView(); return; } }
     window.scrollTo(0, 0);
@@ -391,6 +447,7 @@
   document.getElementById("scrim").addEventListener("click", () => { document.body.classList.remove("nav-open"); menuBtn.setAttribute("aria-expanded", "false"); });
   document.addEventListener("keydown", (e) => {
     if (e.target.closest("input, select, textarea")) return;
+    if (/^#\/picture-book/.test(location.hash) && window.__pbGo) { if (e.key === "ArrowRight") window.__pbGo(1); if (e.key === "ArrowLeft") window.__pbGo(-1); return; }
     const m = location.hash.match(/^#\/reading-record\/(\d+)/); if (!m) return;
     const n = +m[1];
     if (e.key === "ArrowRight" && n < RR.length) location.hash = `#/reading-record/${n + 1}`;

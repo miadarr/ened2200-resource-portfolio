@@ -49,7 +49,34 @@ window.PORTFOLIO = {
   leE: { video: "" },                        // Link to the trailer video (YouTube, Drive, etc.)
 
   /* ---------- 7. Picture Book ---------- */
-  pictureBook: { title: "", blurb: "", link: "", cover: "" },   // due in class Tue, Dec 8
+  pictureBook: {
+    title: "Girls Can Ski!",
+    blurb: "Lucy is a brand-new skier on a mountain full of women and girls who race, turn, and teach. When she falls, she gets back up, and finds out she’s already a skier.",
+    shared: "Tue, Dec 8, 2026",
+    dir: "assets/picture-book/",      // page-01.jpg … page-16.jpg (+ thumbs/)
+    pages: 16,
+    pdf: "assets/picture-book/girls-can-ski.pdf",
+    link: "", cover: "",
+    // Words on each page (used as image descriptions for screen readers)
+    pageText: [
+      "Cover: Girls Can Ski! By Mia Darr",
+      "On the mountain were women and girls. An adventure awaited ahead of them!",
+      "Some were learning to ski and some had been skiing for many, many years!",
+      "Then came Lucy, a brand new skier! Her instructor helped buckle her boots, put on her helmet, and click into her skis.",
+      "“I'm a little scared,” said Lucy. “That's okay,” said her ski instructor. “Everyone starts somewhere!”",
+      "Lucy bent her knees and slowly slid down the snowy hill.",
+      "Whoosh! She made her first turn. “I did it!” Lucy cheered.",
+      "Then, she hit a big block of ice. “Ouch!” Lucy yelled. Lucy fell into the soft snow.",
+      "She brushed off the cold, frosty snow, stood back up, and tried again.",
+      "All around her, women were skiing. Some raced fast. Some made beautiful turns. Some taught others how to ski.",
+      "They were strong. They were brave. They all helped each other.",
+      "With every turn, Lucy became more confident.",
+      "The mountain that once looked so big did not seem so scary anymore.",
+      "“I want to be a great skier someday!” Lucy said. Her instructor smiled. “You are already a skier!”",
+      "Big mountains or little hills, Fast turns or brand-new skills, There is a place for every girl In this wonderful, snowy world.",
+      "Girls can ski. Girls can lead. Girls can do amazing things. And so can you!"
+    ]
+  },
 
   /* ---------- 8. Book Study Group Presentation ---------- */
   bookStudy: { topic: "Women Empowerment in Children’s Literature", group: ["Mia", "Cata", "Caroline", "Caitlin", "Grace"], slides: "https://www.canva.com/design/DAHcs1seZpo/YIw4Qbbv9I6gCMCGmhn5yQ/view", handout: "", books: [] }  // presented Mon, Dec 14
