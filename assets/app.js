@@ -209,7 +209,7 @@
           <h3>The Lorax and Corporate and Social Responsibility</h3>
           <div class="ls-cols">
             <div><b>The Course:</b><ul><li>CSR: shows how businesses balance making money, environmental impact, and stakeholder interests</li><li>The challenge is evaluating trade offs beyond financial performance</li></ul></div>
-            <div><b>The Lorax:</b><ul><li>Not just a silly Dr. Suess Book!</li><li>The Once-ler builds a thriving business by harvesting Truffula Trees</li><li>He ignores the Lorax’s warnings about resource depletion</li></ul></div>
+            <div><b>The Lorax:</b><ul><li>Not just a silly Dr. Seuss Book!</li><li>The Once-ler builds a thriving business by harvesting Truffula Trees</li><li>He ignores the Lorax’s warnings about resource depletion</li></ul></div>
             <div><b>Deepening my Learning:</b><ul><li>Pollutants harm animals without appearing on a company’s balance sheet</li><li>Stakeholder theory: Lorax represents those who do not have a voice</li><li>Sustainability: Destroying the last tree ruins the business</li></ul></div>
             <img src="assets/docs/lorax-cover.jpg" alt="Cover of The Lorax by Dr. Seuss">
           </div>
