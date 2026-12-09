@@ -14,7 +14,7 @@ window.PORTFOLIO = {
   submitted: "December 2026",
 
   // Names of your Literature Discussion Group (LDG) members
-  ldgGroup: [],
+  ldgGroup: ["Caitlin", "Grace", "Caroline"],
 
   // Short line in the footer. Edit or set to "" to remove.
   aiNote: "Website design and code built with help from Claude (AI). Coursework content by Mia Darr.",
