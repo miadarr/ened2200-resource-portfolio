@@ -32,7 +32,7 @@
   /* ---------- Learning experiences ---------- */
   const LES = [
     { id: "a", title: "Awards for Children’s Literature", short: "Award Winners", due: "Due Sun, Sep 20", desc: "Reactions to Jason Chin’s 2022 Caldecott acceptance speech for Watercress and the 2022 Pura Belpré Honor Book Barefoot Dreams of Petra Luna.", done: true, c: "#E4572E" },
-    { id: "b", title: "Reflection on One Book That Deepens Your Learning", short: "Books Galore", due: "Due date TBC", desc: "A reflection on one book that deepens learning in a university course.", done: has(P.leB.text), c: "#F3A712" },
+    { id: "b", title: "Reflection on One Book That Deepens Your Learning", short: "Books Galore", due: "Due date TBC", desc: "A reflection on how The Lorax by Dr. Seuss connects to what I’m learning in my Corporate Social Responsibility course.", done: has(P.leB.text), c: "#F3A712" },
     { id: "c", title: "Cognitively-Demanding Discussion", short: "A Different Pond", due: "Due Sun, Oct 11", desc: "A plan for a high-cognitive-demand story discussion of A Different Pond by Bao Phi for 3rd grade.", done: true, c: "#2A9D8F" },
     { id: "d", title: "Demonstration of a Poem", short: "Poem Performance", due: "Due Sun, Oct 18", desc: `A recorded performance of “${P.leD.poem}” by ${P.leD.poet}.`, done: true, c: "#8E5572" },
     { id: "e", title: "Expository Text Trailer", short: "Actual Size", due: "Due Sun, Nov 15", desc: "A book trailer for Actual Size by Steve Jenkins, paired with Over and Under the Snow by Kate Messner.", done: true, c: "#3D5A98" },
@@ -123,6 +123,7 @@
   function viewNovels() {
     return `<div class="page">
       <header class="page-head"><p class="eyebrow">Tab 3</p><h1>Literature Discussions</h1><p class="lede">Ten Literature Discussion Group sessions, one novel each, read by the whole class. Each novel has its own page with my notes and discussion questions.</p></header>
+      ${has(P.ldgPdf) ? `<div class="pdf-card"><span class="pdf-ico" aria-hidden="true">PDF</span><div><h3>My Complete Literature Discussion Notes</h3><p class="muted">All my LDG notes in one document, ${P.ldgPdfPages || ""} pages, newest first.</p></div><div class="pdf-actions"><a class="btn primary" href="${esc(P.ldgPdf)}" target="_blank" rel="noopener">Open PDF ↗</a><a class="btn" href="${esc(P.ldgPdf)}" download>⬇ Download</a></div></div>` : ""}
       <div class="novel-grid">${P.novels.map((n, i) => `<a class="novel" href="#/novels/${n.id}" style="--c:${NOVEL_COLORS[i % 10]}"><span class="spine">${i + 1}</span><div><h3>${esc(n.title)}</h3><p class="by">${esc(n.author)}</p><div class="meta"><span class="chip">${esc(n.date)}</span>${(C.ldgNotes || {})[n.id] ? `<span class="chip done">✓ ${C.ldgNotes[n.id].items.length} notes</span>` : ""}${n.questionsKey ? `<span class="chip done">My questions</span>` : ""}</div></div></a>`).join("")}</div>
     </div>`;
   }
@@ -148,7 +149,7 @@
       const items = nd.items.map((it, k) => ({ num: it.n || k + 1, tag: qs && it.n ? it.h : "", q: qs && it.n && qs[it.n - 1] ? qs[it.n - 1] : it.h, a: it.a }));
       const intro = qs ? `The ${items.length} original discussion questions I wrote for our group, each with my notes from the discussion.`
         : nd.items.some((x) => !x.n) ? `My notes from our group’s discussion, organized by topic.` : `${items.length} discussion questions, with my notes from our group’s discussion.`;
-      return `<section><h2>Discussion Questions &amp; My Notes</h2><p class="muted" style="margin:6px 0 20px">${esc(intro)}</p>
+      return `<section><h2>Discussion Questions &amp; My Notes</h2><p class="muted" style="margin:6px 0 20px">${esc(intro)}${has(P.ldgPdf) ? ` <a href="${esc(P.ldgPdf)}" target="_blank" rel="noopener">See the original notes (PDF) ↗</a>` : ""}</p>
         <ol class="notes">${items.map((it) => `<li><span class="nnum">${it.num}</span><div>${it.tag ? `<span class="ntag">${esc(it.tag)}</span>` : ""}<h3>${esc(it.q)}</h3><p class="nlabel">My notes</p><ul>${it.a.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div></li>`).join("")}</ol></section>`;
     }
     return `${qs ? `<section><h2>My LDG Discussion Questions</h2><ol class="qlist">${qs.map((q) => `<li><span>${esc(q)}</span></li>`).join("")}</ol></section>` : ""}
@@ -200,7 +201,10 @@
   const LE_VIEWS = {
     a: () => leShell("a", `<p class="lede">Two award-winning works: the 2022 Caldecott Medal winner <em>Watercress</em> (seen through Jason Chin’s acceptance speech) and the 2022 Pura Belpré Honor Book <em>Barefoot Dreams of Petra Luna</em>.</p>
       ${C.leA.map((s, i) => `<article class="essay-block"><p class="eyebrow">Part ${i + 1}</p><h2>${esc(s.h)}</h2><p class="sub">${esc(s.book)}</p><div class="prose">${paras(s.paras)}</div></article>`).join("")}`),
-    b: () => leShell("b", has(P.leB.text) ? `<article class="essay-block">${has(P.leB.title) ? `<h2>${esc(P.leB.title)}</h2>` : ""}<div class="prose">${paras(P.leB.text.split(/\n\s*\n/))}</div></article>` : placeholder("Coming soon", "My reflection on one book that deepens my learning in a university course will go here once it’s complete (due date to be confirmed).")),
+    b: () => leShell("b", has(P.leB.text) ? `<p class="lede">Rereading a childhood favorite, <em>The Lorax</em>, through the lens of my Corporate Social Responsibility course.</p>
+      <div class="table-wrap" style="margin:26px 0 6px"><table class="kv"><tr><th>Book</th><td><em>The Lorax</em> by Dr. Seuss</td></tr><tr><th>University course</th><td>Corporate Social Responsibility</td></tr><tr><th>Ideas explored</th><td>Externalities · sustainability · stakeholder advocates</td></tr></table></div>
+      ${has(P.leB.pdf) ? `<p style="margin:16px 0 0"><a class="btn" href="${esc(P.leB.pdf)}" target="_blank" rel="noopener">📄 View original (PDF)</a></p>` : ""}
+      <article class="essay-block">${has(P.leB.title) ? `<h2>${esc(P.leB.title)}</h2>` : ""}<div class="prose">${paras(P.leB.text.split(/\n\s*\n/))}</div></article>` : placeholder("Coming soon", "My reflection on one book that deepens my learning in a university course will go here once it’s complete (due date to be confirmed).")),
     c: () => { const d = C.leC; return leShell("c", `
       <div class="table-wrap" style="margin-bottom:30px"><table class="kv"><tr><th>Picture book</th><td><em>A Different Pond</em> by Bao Phi, illustrated by Thi Bui</td></tr><tr><th>Grade level</th><td>3rd Grade</td></tr><tr><th>Focus</th><td>Inferential thinking and high-cognitive-demand discussion language</td></tr></table></div>
       <section><p class="eyebrow">I. First reading</p><h2>Discussion Topic 1</h2><div class="callout" style="margin-top:16px"><span class="k">Big question</span>What do the small moments between the boy and his dad tell us about their relationship?</div><div class="prose no-drop" style="margin-top:20px"><p>${esc(d.topic1)}</p></div></section>
