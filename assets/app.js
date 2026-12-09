@@ -186,7 +186,7 @@
   function viewLEs() {
     return `<div class="page">
       <header class="page-head"><p class="eyebrow">Tab 5</p><h1>Learning Experiences</h1><p class="lede">My original Learning Experiences, in alphabetical order, each in its own section. Each one explores literature and literary activities that build on the course content.</p></header>
-      <div class="le-grid">${LES.map((l) => `<a class="le-card" href="#/le/${l.id}" style="--c:${l.c}"><span class="le-letter">${l.id.toUpperCase()}</span><h3>${esc(l.title)}</h3><p>${esc(l.desc)}</p><div class="foot"><span class="chip">${esc(l.due)}</span>${l.done ? `<span class="chip done">✓ Submitted</span>` : ""}</div></a>`).join("")}</div>
+      <div class="le-grid">${LES.map((l) => `<a class="le-card" href="#/le/${l.id}" style="--c:${l.c}"><span class="le-letter">${l.id.toUpperCase()}</span><h3>${esc(l.title)}</h3><p>${esc(l.desc)}</p><div class="foot"><span class="chip">${esc(l.due)}</span>${l.done ? `<span class="chip done">✓ ${l.id === "b" ? "Complete" : "Submitted"}</span>` : ""}</div></a>`).join("")}</div>
     </div>`;
   }
   function leShell(id, inner) {
