@@ -260,7 +260,7 @@
         <div class="stat" style="--c:#6A994E"><i></i><b>${RR.length}</b><span>picture books</span></div>
         <div class="stat" style="--c:#F3A712"><i></i><b>${sinceCount}</b><span>published after 2010</span></div>
         <div class="stat" style="--c:#2A9D8F"><i></i><b>${avgOverall}</b><span>average overall rating</span></div>
-        <div class="stat" style="--c:#3D5A98"><i></i><b>${ymin}–${String(ymax).slice(2)}</b><span>publication years</span></div>
+        <div class="stat" style="--c:#3D5A98"><i></i><b>${ymin}–${String(ymin).slice(0, 2) === String(ymax).slice(0, 2) ? String(ymax).slice(2) : ymax}</b><span>publication years</span></div>
       </div>
       <section class="section">
         <div class="shelf-wrap"><div class="shelf" role="list" aria-label="Bookshelf of all ${RR.length} books">${RR.map((b) => { const [bg] = palFor(b), r = rng(hash(b.title)); const light = ["#F3A712", "#F4A261"].includes(bg); return `<a role="listitem" class="spine-b ${light ? "light" : ""}" href="#/reading-record/${b.n}" title="${b.n}. ${esc(b.title)}" style="--c:${bg};--h:${130 + Math.round(r() * 50)}px;--w:${26 + Math.round(r() * 12)}px">${esc(b.title)}</a>`; }).join("")}</div>
