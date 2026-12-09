@@ -557,19 +557,19 @@ window.CONTENT = {
    "illustrator": "Jen Corace",
    "publisher": "HarperCollins",
    "content": {
-    "rating": null,
+    "rating": 1,
     "comment": "I like how this book turns everyday life equations made of words instead of numbers. It starts simple, like “yes+no=maybe,” and then the equations get harder and more fun as it goes. Some of my favorites were “wishes+frosting=birthday,” and “birds + buds = spring.” It made me think about how little things add up to make big moments like friendship and birthdays."
    },
    "style": {
-    "rating": null,
+    "rating": 1,
     "comment": "The style is clever, short, and playful. Each page is just one equation so it is quick to read, but you still have to think a little to figure out the answer. The tone is warm and funny, and it invites you to join in instead of just listening. It is a creative way to teach a lesson."
    },
    "illus": {
-    "rating": null,
+    "rating": 3,
     "comment": "They are clean and colorful, with precise black lines, washes of color, and lots of white space. They help you solve the equations and add to the happy feel of the book. I liked that the pictures are simple, so your eyes go right to the idea on each page."
    },
    "overall": {
-    "rating": null,
+    "rating": 2,
     "comment": "It is a creative, cheerful book that makes you see regular life in a new way. It is short and easy to read, but still makes you think. I would recommend it to kids who like word games, math, or coming up with their own ideas."
    },
    "n": 23,
